@@ -1,0 +1,80 @@
+We often need to have conditional logic inside the ansible playbooks depending on the OS and hardware platform. This documents the common permutations. We don’t capture all the output of `ansible -m setup` but this should be enough to serve as a reference.
+
+# Hardware Platform Specific
+
+## Raspberry Pi 3
+
+```
+"ansible_architecture": "armv7l",
+"ansible_bios_version": "NA",
+"ansible_processor": [
+    "ARMv7 Processor rev 4 (v7l)",
+    "ARMv7 Processor rev 4 (v7l)",
+    "ARMv7 Processor rev 4 (v7l)",
+    "ARMv7 Processor rev 4 (v7l)"
+],
+"ansible_processor_cores": 1,
+"ansible_processor_count": 4,
+"ansible_processor_vcpus": 4,
+```
+
+## Raspberry Pi Zero W
+
+```
+fillmein
+```
+
+# VirtualBox - Debian Jessie
+
+```
+"ansible_architecture": "x86_64",
+"ansible_bios_version": "VirtualBox",
+"ansible_distribution": "Debian",
+"ansible_distribution_major_version": "8",
+"ansible_lsb": {
+    "codename": "jessie",
+    "description": "Debian GNU/Linux 8.6 (jessie)",
+    "id": "Debian",
+    "major_release": "8",
+    "release": "8.6"
+},
+"ansible_os_family": "Debian",
+"ansible_product_name": "VirtualBox",
+"ansible_virtualization_type": "virtualbox”,
+```
+
+# VirtualBox - Ubuntu Xenial
+
+…
+
+# AWS - Debian Jessie
+
+…
+
+# AWS - Ubuntu Xenial
+
+…
+
+# Raspbian Jessie
+
+```
+"ansible_distribution": "Debian",
+"ansible_distribution_major_version": "8",
+"ansible_distribution_release": "jessie",
+"ansible_lsb": {
+    "codename": "jessie",
+    "description": "Raspbian GNU/Linux 8.0 (jessie)",
+    "id": "Raspbian",
+    "major_release": "8",
+    "release": "8.0"
+},
+"ansible_os_family": "Debian",
+"ansible_product_name": "NA”,
+```
+
+# Armbian - Debian Jessie
+
+…
+
+
+# Armbian - Ubuntu Xenial
