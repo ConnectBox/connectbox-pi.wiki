@@ -24,6 +24,18 @@ We often need to have conditional logic inside the ansible playbooks depending o
 fillmein
 ```
 
+## Pine64
+
+```
+fillmein
+```
+
+## Orange Pi Zero
+
+```
+fillmein
+```
+
 # VirtualBox - Debian Jessie
 
 ```
