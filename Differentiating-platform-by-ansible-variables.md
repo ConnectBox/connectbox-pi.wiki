@@ -4,10 +4,15 @@ We often need to have conditional logic inside the ansible playbooks depending o
 
 
 
-| Ansible Variable       | Value     |
-| ---------------------- | --------- |
-| first                  |   2       |
-| second                 |   2       |
+| Ansible Variable            | Raspberry Pi 3              | Raspberry Pi Zero W | Orange Pi Zero              | VirtualBox | AWS | Pine64 |
+| --------------------------- | --------------------------- | ------------------- | --------------------------- | ---------- | --- | ------ |
+| ansible_architecture        | armv7l                      |                     | armv7l                      | x86_64     |     |        |
+| ansible_bios_version        | NA                          |                     | NA                          | VirtualBox |     |        |
+| ansible_processor[0]        | ARMv7 Processor rev 4 (v7l) |                     | ARMv7 Processor rev 5 (v7l) | (depends)  |     |        |
+| ansible_processor_cores     | 1                           |                     | 1                           | (depends)  |     |        |
+| ansible_processor_count     | 4                           |                     | 0                           | (depends)  |     |        |
+| ansible_processor_vcpus     | 4                           |                     | 0                           | (depends)  |     |        |
+| ansible_virtualization_type | NA                          |                     | NA                          | VirtualBox |     |        |
 
 
 
