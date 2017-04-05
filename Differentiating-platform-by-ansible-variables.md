@@ -1,64 +1,19 @@
 We often need to have conditional logic inside the ansible playbooks depending on the OS and hardware platform. This documents the common permutations. We don’t capture all the output of `ansible -m setup` but this should be enough to serve as a reference.
 
-# Hardware Platform Specific
+# Hardware Platforms
 
+| Ansible Variable            | Raspberry Pi 3              | Raspberry Pi Zero W                    | Orange Pi Zero              | VirtualBox | AWS | Pine64                            |
+| --------------------------- | --------------------------- | -------------------------------------- | --------------------------- | ---------- | --- | --------------------------------- |
+| ansible_architecture        | armv7l                      | armv6l                                 | armv7l                      | x86_64     |     | aarch64                           |
+| ansible_bios_version        | NA                          | NA                                     | NA                          | VirtualBox |     | NA                                |
+| ansible_processor[0]        | ARMv7 Processor rev 4 (v7l) | ARMv6-compatible processor rev 7 (v6l) | ARMv7 Processor rev 5 (v7l) | (depends)  |     | AArch64 Processor rev 4 (aarch64) |
+| ansible_processor_cores     | 1                           | 1                                      | 1                           | (depends)  |     | 1                                 |
+| ansible_processor_count     | 4                           | 1                                      | 0                           | (depends)  |     | 1                                 |
+| ansible_processor_vcpus     | 4                           | 1                                      | 0                           | (depends)  |     | 1                                 |
+| ansible_virtualization_type | NA                          | NA                                     | NA                          | VirtualBox |     | NA                                |
 
+# Operating Systems
 
-| Ansible Variable            | Raspberry Pi 3              | Raspberry Pi Zero W | Orange Pi Zero              | VirtualBox | AWS | Pine64 |
-| --------------------------- | --------------------------- | ------------------- | --------------------------- | ---------- | --- | ------ |
-| ansible_architecture        | armv7l                      |                     | armv7l                      | x86_64     |     |        |
-| ansible_bios_version        | NA                          |                     | NA                          | VirtualBox |     |        |
-| ansible_processor[0]        | ARMv7 Processor rev 4 (v7l) |                     | ARMv7 Processor rev 5 (v7l) | (depends)  |     |        |
-| ansible_processor_cores     | 1                           |                     | 1                           | (depends)  |     |        |
-| ansible_processor_count     | 4                           |                     | 0                           | (depends)  |     |        |
-| ansible_processor_vcpus     | 4                           |                     | 0                           | (depends)  |     |        |
-| ansible_virtualization_type | NA                          |                     | NA                          | VirtualBox |     |        |
-
-
-
-## Raspberry Pi 3
-
-```
-"ansible_architecture": "armv7l",
-"ansible_bios_version": "NA",
-"ansible_processor": [
-    "ARMv7 Processor rev 4 (v7l)",
-    "ARMv7 Processor rev 4 (v7l)",
-    "ARMv7 Processor rev 4 (v7l)",
-    "ARMv7 Processor rev 4 (v7l)"
-],
-"ansible_processor_cores": 1,
-"ansible_processor_count": 4,
-"ansible_processor_vcpus": 4,
-```
-
-## Raspberry Pi Zero W
-
-```
-fillmein
-```
-
-## Pine64
-
-```
-fillmein
-```
-
-## Orange Pi Zero
-
-```
-"ansible_architecture": "armv7l",
-"ansible_bios_version": "NA",
-"ansible_processor": [
-    "ARMv7 Processor rev 5 (v7l)"
-],
-"ansible_processor_cores": 1,
-"ansible_processor_count": 0,
-"ansible_processor_threads_per_core": 1,
-"ansible_processor_vcpus": 0,
-"ansible_product_name": "NA",
-"ansible_virtualization_type": "NA",
-```
 
 # VirtualBox - Debian Jessie
 
