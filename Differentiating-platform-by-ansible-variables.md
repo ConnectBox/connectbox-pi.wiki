@@ -1,4 +1,4 @@
-We often need to have conditional logic inside the ansible playbooks depending on the OS and hardware platform. This documents the common permutations. We don’t capture all the output of `ansible -m setup` but this should be enough to serve as a reference.
+We often need to have conditional logic inside the ansible playbooks depending on the OS and hardware platform. This documents the common permutations. We don’t capture all the output of `ansible -m setup` but this should be enough to serve as a reference. Variables come from an `ansible -m setup` run using Ansible 2.1.2.0
 
 # Hardware Platforms
 
@@ -8,78 +8,40 @@ We often need to have conditional logic inside the ansible playbooks depending o
 | ansible_bios_version        | NA             | NA                  | NA             | VirtualBox |     | NA      |
 | ansible_processor_cores     | 1              | 1                   | 1              | (depends)  |     | 1       |
 | ansible_processor_count     | 4              | 1                   | 0              | (depends)  |     | 1       |
-| ansible_processor_vcpus     | 4              | 1                   | 0              | (depends)  |     | 1       |
 | ansible_virtualization_type | NA             | NA                  | NA             | VirtualBox |     | NA      |
+
+# Processor Specifics
+
+ansible_processor has an inconsistent length but ansible_processor[0] is:
+
+* Raspberry Pi 3: ARMv7 Processor rev 4 (v7l)
+* Raspberry Pi Zero W: ARMv6-compatible processor rev 7 (v6l)
+* Orange Pi Zero: ARMv7 Processor rev 5 (v7l)
+* Pine64: AArch64 Processor rev 4 (aarch64)
+
+(Information is too wide to put into the table above)
+
 # Operating Systems
 
+| Ansible Variable             | Jessie | Xenial | Raspbian | Armbian Jessie | Armbian Xenial |
+| ---------------------------- | ------ | ------ | -------- | -------------- | -------------- |
+| ansible_distribution         | Debian | Ubuntu | Debian   | Debian         | Ubuntu         |
+| ansible_lsb["codename"]      | jessie | xenial | jessie   | jessie         | xenial         |
+| ansible_lsb["id"]            | Debian | Ubuntu | Raspbian | Debian         | Ubuntu         |
+| ansible_lsb["major_release"] | 8      | 16     | 8        | 8              | 16             |
+| ansible_lsb["release"]       | 8.7    | 16.04  | 8.0      | 8.7            | 16.04          |
+| ansible_os_family            | Debian | Debian | Debian   | Debian         | Debian         |
 
-# VirtualBox - Debian Jessie
+The release version of Jessie increments based on periodic releases. Xenial does not.
 
-```
-"ansible_architecture": "x86_64",
-"ansible_bios_version": "VirtualBox",
-"ansible_distribution": "Debian",
-"ansible_distribution_major_version": "8",
-"ansible_lsb": {
-    "codename": "jessie",
-    "description": "Debian GNU/Linux 8.6 (jessie)",
-    "id": "Debian",
-    "major_release": "8",
-    "release": "8.6"
-},
-"ansible_os_family": "Debian",
-"ansible_product_name": "VirtualBox",
-"ansible_virtualization_type": "virtualbox”,
-```
+Differentiating an Armbian installation from the corresponding Ubuntu or Jessie release is _probably_ best done by combining a variable above with the presence of "arm" or "aarch" in the ansible_architecture.
 
-# VirtualBox - Ubuntu Xenial
+# Kernel Versions
 
-…
+The versions are likely to change, but it's possible the format is still helpful
 
-# AWS - Debian Jessie
-
-…
-
-# AWS - Ubuntu Xenial
-
-…
-
-# Raspbian Jessie
-
-```
-"ansible_distribution": "Debian",
-"ansible_distribution_major_version": "8",
-"ansible_distribution_release": "jessie",
-"ansible_lsb": {
-    "codename": "jessie",
-    "description": "Raspbian GNU/Linux 8.0 (jessie)",
-    "id": "Raspbian",
-    "major_release": "8",
-    "release": "8.0"
-},
-"ansible_os_family": "Debian",
-"ansible_product_name": "NA”,
-```
-
-# Armbian - Debian Jessie
-
-…
-
-
-# Armbian - Ubuntu Xenial
-
-```
-"ansible_distribution": "Ubuntu",
-"ansible_distribution_major_version": "16",
-"ansible_distribution_release": "xenial",
-"ansible_lsb": {
-    "codename": "xenial",
-    "description": "Ubuntu 16.04.1 LTS",
-    "id": "Ubuntu",
-    "major_release": "16",
-    "release": "16.04"
-},
-"ansible_os_family": "Debian",
-"ansible_product_name": "NA",
-"ansible_virtualization_type": "NA”,
-```
+* Armbian Jessie Legacy Pine64: 3.10.104-pine64
+* Armbian Xenial Legacy Orange Pi Zero: 3.4.113-sun8i
+* Raspbian Raspberry Pi 3: 4.4.21-v7+
+* Raspbian Raspberry Pi Zero W: 4.4.50+
+* Xenial: 4.4.0-57-generic
