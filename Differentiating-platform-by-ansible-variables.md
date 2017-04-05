@@ -45,3 +45,4 @@ The versions are likely to change, but it's possible the format is still helpful
 * Raspbian Raspberry Pi 3: 4.4.21-v7+
 * Raspbian Raspberry Pi Zero W: 4.4.50+
 * Xenial: 4.4.0-57-generic
+* Jessie: 3.16.0-4-amd64
