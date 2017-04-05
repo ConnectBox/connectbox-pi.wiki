@@ -33,7 +33,17 @@ fillmein
 ## Orange Pi Zero
 
 ```
-fillmein
+"ansible_architecture": "armv7l",
+"ansible_bios_version": "NA",
+"ansible_processor": [
+    "ARMv7 Processor rev 5 (v7l)"
+],
+"ansible_processor_cores": 1,
+"ansible_processor_count": 0,
+"ansible_processor_threads_per_core": 1,
+"ansible_processor_vcpus": 0,
+"ansible_product_name": "NA",
+"ansible_virtualization_type": "NA",
 ```
 
 # VirtualBox - Debian Jessie
@@ -90,3 +100,19 @@ fillmein
 
 
 # Armbian - Ubuntu Xenial
+
+```
+"ansible_distribution": "Ubuntu",
+"ansible_distribution_major_version": "16",
+"ansible_distribution_release": "xenial",
+"ansible_lsb": {
+    "codename": "xenial",
+    "description": "Ubuntu 16.04.1 LTS",
+    "id": "Ubuntu",
+    "major_release": "16",
+    "release": "16.04"
+},
+"ansible_os_family": "Debian",
+"ansible_product_name": "NA",
+"ansible_virtualization_type": "NA”,
+```
