@@ -2,6 +2,15 @@ We often need to have conditional logic inside the ansible playbooks depending o
 
 # Hardware Platform Specific
 
+
+
+| Ansible Variable       | Value     |
+| ---------------------- | --------- |
+| first                  |   2       |
+| second                 |   2       |
+
+
+
 ## Raspberry Pi 3
 
 ```
