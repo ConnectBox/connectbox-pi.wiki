@@ -34,7 +34,7 @@ ansible_processor has an inconsistent length but ansible_processor[0] is:
 
 The release version of Jessie increments based on periodic releases. Xenial does not.
 
-Differentiating an Armbian installation from the corresponding Ubuntu or Jessie release is _probably_ best done by combining a variable above with the presence of "arm" or "aarch" in the ansible_architecture.
+Differentiating an Armbian installation from the corresponding Ubuntu or Jessie release is currently done by checking for the presence of /etc/armbian.txt on the filesystem. Newer versions of Armbian also contain the file /etc/armbian-release
 
 # Kernel Versions
 
