@@ -28,13 +28,14 @@ ansible_processor has an inconsistent length but ansible_processor[0] is:
 | ansible_os_family            | Debian | Debian | Debian   | Debian         | Debian         |
 | ansible_distribution         | Debian | Ubuntu | Debian   | Debian         | Ubuntu         |
 | ansible_lsb["id"]            | Debian | Ubuntu | Raspbian | Debian         | Ubuntu         |
+| connectbox_os                | Debian | Ubuntu | Raspbian | Armbian        | Armbian        |
 | ansible_lsb["codename"]      | jessie | xenial | jessie   | jessie         | xenial         |
 | ansible_lsb["major_release"] | 8      | 16     | 8        | 8              | 16             |
 | ansible_lsb["release"]       | 8.7    | 16.04  | 8.0      | 8.7            | 16.04          |
 
 The release version of Jessie increments based on periodic releases. Xenial does not.
 
-Differentiating an Armbian installation from the corresponding Ubuntu or Jessie release is currently done by checking for the presence of /etc/armbian.txt on the filesystem. Newer versions of Armbian also contain the file /etc/armbian-release
+Differentiating an Armbian installation from the corresponding Ubuntu or Jessie release is currently done by checking for the presence of /etc/armbian.txt or /etc/armbian-release
 
 # Kernel Versions
 
