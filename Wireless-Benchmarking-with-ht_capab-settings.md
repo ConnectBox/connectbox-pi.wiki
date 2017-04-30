@@ -251,12 +251,11 @@ Reverse mode, remote host 10.129.0.1 is sending
 [  4]   0.00-10.00  sec  45.3 MBytes  38.0 Mbits/sec                  receiver
 
 iperf Done.
-# Pine 64
 ```
 
 ### ht_capab=[HT40][SHORT-GI-20][DDDS_CCK-40]
 
-(Macbook still listed a 20MHz connection)
+(Macbook still reported a 20MHz connection)
 
 * Forward: (28.0+21.9+27.5+27.5+28.5)/5 => 26.7 Mbits/sec
 * Reverse: (39.9+39.2+40.6+40.4+40.6)/5 => 40.1 Mbits/sec
@@ -369,7 +368,9 @@ Reverse mode, remote host 10.129.0.1 is sending
 iperf Done.
 ```
 
-Armbian 5.25.
+# Pine 64
+
+Running Armbian 5.25 Ubuntu Xenial
 
 ```
 root@connectbox:~# iw phy phy0 info
