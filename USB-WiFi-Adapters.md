@@ -1,7 +1,6 @@
 Initial testing of various single board computers suggests that few (or possibly none) will meet the project's requirements for WiFi performance. The following is the work-in-progress test results of various USB adapters:
 
-| Manufacturer | Model | 2.4Ghz | 5Ghz | External   
-Antenna | Chipset |
+| Manufacturer | Model | 2.4Ghz | 5Ghz | External Antenna | Chipset |
 | ------------ | ----- | ------ | ---- | ---------------- | ------- |
 | TP-Link | [TL-WN725N](http://www.tp-link.com/us/products/details/TL-WN725N.html) | Y | N | N | RTL8188CUS or RTL8188EUS  |
 | TP-Link | [TL-WDN4200](http://www.tp-link.com/en/products/details/TL-WDN4200.html) | Y | Y | N | RT3573 |
