@@ -4,6 +4,7 @@ Initial testing of various single board computers suggests that few (or possibly
 | ------------ | ----- | ------ | ---- | ---------------- | ------- |
 | TP-Link | [TL-WN725N](http://www.tp-link.com/us/products/details/TL-WN725N.html) | Y | N | N | RTL8188CUS or RTL8188EUS  |
 | TP-Link | [TL-WDN4200](http://www.tp-link.com/en/products/details/TL-WDN4200.html) | Y | Y | N | RT3573 |
+| TP-Link | [TL-WN821N](http://www.tp-link.com/en/products/details/TL-WN821N.html) | Y | Y | N | [AR9001U-2NG](https://wikidevi.com/wiki/TP-LINK_TL-WN821N_v1) or [AR9002U-2NG](https://wikidevi.com/wiki/TP-LINK_TL-WN821N_v3) or [RTL8192CU](https://wikidevi.com/wiki/TP-LINK_TL-WN821N_v4)  or [RTL8192EU](https://wikidevi.com/wiki/TP-LINK_TL-WN821N_v5) |
 | ANEWKODI | [600Mbps Wifi](http://anewkodi.com/?product=network-adapter-usb-wi-fi-dongle-adapter-600mbps) | Y | Y | Y | MT7610U or RTL8821AU |
 | Panda Wireless | [PAU03](http://www.pandawireless.com/pandaUltra.htm) | Y | N | N | RT3070 |
 | D-Link | [DWA-171](http://www.dlink.com/uk/en/products/dwa-171-wireless-ac-dual-band-usb-adapter) | Y | Y | N | RTL8811AU or MT7610U |
