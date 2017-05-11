@@ -2,15 +2,15 @@ Initial testing of various single board computers suggests that few (or possibly
 
 [test](http://test.com)
 
-| Manufacturer | Model | 2.4Ghz | 5Ghz | External Antenna | Chipset | URL |
-| ------------ | ----- | ------ | ---- | ---------------- | ------- | --- |
-| TP-Link | TL-WN725N | Y | N | N | RTL8188CUS or RTL8188EUS  | [⎆](http://www.tp-link.com/us/products/details/TL-WN725N.html) |
-| TP-Link | TL-WDN4200 | Y | Y | N | RT3573 | [⎆](http://www.tp-link.com/en/products/details/TL-WDN4200.html) |
-| ANEWKODI | 600Mbps | Y | Y | Y | MT7610U or RTL8821AU | [⎆](http://anewkodi.com/?product=network-adapter-usb-wi-fi-dongle-adapter-600mbps) |
-| Panda Wireless | PAU03 or IGU03 | Y | N | N | RT3070 | [⎆](http://www.pandawireless.com/pandaUltra.htm) |
-| D-Link | DWA-171 | Y | Y | N | RTL8811AU or MT7610U | [⎆](http://www.dlink.com/uk/en/products/dwa-171-wireless-ac-dual-band-usb-adapter) |
-| Edimax | EW-7811Un | Y | N | N | RTL8188CUS | [⎆](http://us.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/us/wireless_adapters_n150/ew-7811un/) |
-| Canakit | Pi Wifi | Y | N | N | RT5370 | [⎆](https://www.canakit.com/raspberry-pi-wifi.html) |
-| Detroit DIY |  | Y | N | Y | RT5370 | [⎆](http://detroit-electronics.com/Wifi_Adapter_Dongle_For_Raspberry_Pi/wifi-for-raspberry-pi-antenna) |
-| EDUP | EP-AC1617 | Y | Y | N | MTK7612 or RTL8812 | [⎆](http://www.szedup.com/product-item/802-11ac-ac-dual-band-wifi-usb-adapter-new-design/) |
-| EDUP | EP-MS1559 | Y | N | Y | RTL8192U | [⎆](http://www.szedup.com/product-item/300m-wifi-adapter-antenna/) |
+| Manufacturer | Model | 2.4Ghz | 5Ghz | External Antenna | Chipset |
+| ------------ | ----- | ------ | ---- | ---------------- | ------- |
+| TP-Link | [TL-WN725N](http://www.tp-link.com/us/products/details/TL-WN725N.html) | Y | N | N | RTL8188CUS or RTL8188EUS  |
+| TP-Link | [TL-WDN4200](http://www.tp-link.com/en/products/details/TL-WDN4200.html) | Y | Y | N | RT3573 |
+| ANEWKODI | [600Mbps Wifi](http://anewkodi.com/?product=network-adapter-usb-wi-fi-dongle-adapter-600mbps) | Y | Y | Y | MT7610U or RTL8821AU |
+| Panda Wireless | [PAU03](http://www.pandawireless.com/pandaUltra.htm) | Y | N | N | RT3070 |
+| D-Link | [DWA-171](http://www.dlink.com/uk/en/products/dwa-171-wireless-ac-dual-band-usb-adapter) | Y | Y | N | RTL8811AU or MT7610U |
+| Edimax | [EW-7811Un](http://us.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/us/wireless_adapters_n150/ew-7811un/) | Y | N | N | RTL8188CUS |
+| Canakit | [RPi WiFi](https://www.canakit.com/raspberry-pi-wifi.html) | Y | N | N | RT5370 |
+| Detroit DIY | [WiFi Dongle](http://detroit-electronics.com/Wifi_Adapter_Dongle_For_Raspberry_Pi/wifi-for-raspberry-pi-antenna) | Y | N | Y | RT5370 |
+| EDUP | [EP-AC1617](http://www.szedup.com/product-item/802-11ac-ac-dual-band-wifi-usb-adapter-new-design/) | Y | Y | N | MTK7612 or RTL8812 |
+| EDUP | [EP-MS1559](http://www.szedup.com/product-item/300m-wifi-adapter-antenna/) | Y | N | Y | RTL8192U |
