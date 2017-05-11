@@ -10,7 +10,7 @@ Initial testing of various single board computers suggests that few (or possibly
 | Panda Wireless | PAU03 or IGU03 | Y | N | N | RT3070 | [⎆](http://www.pandawireless.com/pandaUltra.htm) |
 | D-Link | DWA-171 | Y | Y | N | RTL8811AU or MT7610U | [⎆](http://www.dlink.com/uk/en/products/dwa-171-wireless-ac-dual-band-usb-adapter) |
 | Edimax | EW-7811Un | Y | N | N | RTL8188CUS | [⎆](http://us.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/us/wireless_adapters_n150/ew-7811un/) |
-| Canakit | Pi Wifi | Y | N | N | RT5370 | (https://www.canakit.com/raspberry-pi-wifi.html) |
+| Canakit | Pi Wifi | Y | N | N | RT5370 | [⎆](https://www.canakit.com/raspberry-pi-wifi.html) |
 | Detroit DIY |  | Y | N | Y | RT5370 | [⎆](http://detroit-electronics.com/Wifi_Adapter_Dongle_For_Raspberry_Pi/wifi-for-raspberry-pi-antenna) |
 | EDUP | EP-AC1617 | Y | Y | N | MTK7612 or RTL8812 | [⎆](http://www.szedup.com/product-item/802-11ac-ac-dual-band-wifi-usb-adapter-new-design/) |
 | EDUP | EP-MS1559 | Y | N | Y | RTL8192U | [⎆](http://www.szedup.com/product-item/300m-wifi-adapter-antenna/) |
