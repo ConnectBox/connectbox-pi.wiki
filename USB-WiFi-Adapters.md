@@ -1,4 +1,4 @@
-Initial testing of various single board computers suggests that few (or possibly none) will meet the project's requirements for WiFi performance. The following is the work-in-progress test results of various USB adapters:
+The following is the work-in-progress test results of various USB adapters:
 
 | Manufacturer | Model | 2.4Ghz | 5Ghz | External Antenna | Chipset |
 | ------------ | ----- | ------ | ---- | ---------------- | ------- |
