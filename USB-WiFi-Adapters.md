@@ -1,6 +1,7 @@
 Initial testing of various single board computers suggests that few (or possibly none) will meet the project's requirements for WiFi performance. The following is the work-in-progress test results of various USB adapters:
 
 | Manufacturer | Model | 2.4Ghz | 5Ghz | External Antenna | Chipset | Manufacturer URL |
+| ------------ | ----- | ------ | ---- | ---------------- | ------- | ---------------- |
 | TP-Link | TL-WN725N | Y | N | N | RTL8188CUS or RTL8188EUS | $10  | http://www.tp-link.com/us/products/details/TL-WN725N.html |
 | TP-Link | TL-WDN4200 | Y | Y | N | RT3573 | $13  | http://www.tp-link.com/en/products/details/TL-WDN4200.html |
 | ANEWKODI | 600Mbps | Y | Y | Y | MT7610U or RTL8821AU | $21  | http://anewkodi.com/?product=network-adapter-usb-wi-fi-dongle-adapter-600mbps |
