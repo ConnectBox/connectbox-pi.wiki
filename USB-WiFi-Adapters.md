@@ -2,7 +2,7 @@ The following is the work-in-progress test results of various USB adapters:
 
 | Manufacturer | Model | 2.4Ghz | 5Ghz | External Antenna |
 | ------------ | ----- | ------ | ---- | ---------------- |
-| TP-Link | [TL-WN725N](http://www.tp-link.com/us/products/details/TL-WN725N.html) | Y | N | N |
+| TP-Link | [TL-WN725N](#tp-link-tl-wn725n) | Y | N | N |
 | TP-Link | [TL-WDN4200](http://www.tp-link.com/en/products/details/TL-WDN4200.html) | Y | Y | N |
 | TP-Link | [TL-WN821N](http://www.tp-link.com/en/products/details/TL-WN821N.html) | Y | N | N |
 | ANEWKODI | [600Mbps Wifi](http://anewkodi.com/?product=network-adapter-usb-wi-fi-dongle-adapter-600mbps) | Y | Y | Y |
@@ -17,8 +17,8 @@ The following is the work-in-progress test results of various USB adapters:
 
 ## TP-Link TL-WN725N
 
-Manufacturer Details: [TL-WN725N](http://www.tp-link.com/us/products/details/TL-WN725N.html)
-Chipset: RTL8188CUS (v1) or RTL8188EUS (v2)
-WikiDevi: [TP-LINK TL-WN725N v1](https://wikidevi.com/wiki/TP-LINK_TL-WN725N_v1), [TP-LINK TL-WN725N v2](https://wikidevi.com/wiki/TP-LINK_TL-WN725N_v2)
+Manufacturer Details: [TL-WN725N](http://www.tp-link.com/us/products/details/TL-WN725N.html) . 
+Chipset: RTL8188CUS (v1) or RTL8188EUS (v2) . 
+WikiDevi: [TP-LINK TL-WN725N v1](https://wikidevi.com/wiki/TP-LINK_TL-WN725N_v1), [TP-LINK TL-WN725N v2](https://wikidevi.com/wiki/TP-LINK_TL-WN725N_v2) . 
 
 
