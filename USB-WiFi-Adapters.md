@@ -25,7 +25,7 @@ Since there is a lot of information to summarize here, the following table summa
 | [Premiertek PT-8811AU](http://www.premiertek.net/products/networking/PT-8811AU.html) | 2.4 + 5 | I | ? | ? | ? |
 | [D-Link DWA-171](http://www.dlink.com/uk/en/products/dwa-171-wireless-ac-dual-band-usb-adapter) | 2.4 + 5 | I | ? | ? | ? |
 | [Edimax EW-7811Un](http://us.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/us/wireless_adapters_n150/ew-7811un/) | 2.4 | I | ? | ? | ? |
-| [Canakit RPi WiFi](https://www.canakit.com/raspberry-pi-wifi.html) | 2.4 | I | RT5370 | ? | ? | ? |
+| [Canakit RPi WiFi](https://www.canakit.com/raspberry-pi-wifi.html) | 2.4 | I | ? | ? | ? |
 | [Detroit DIY WiFi Dongle](http://detroit-electronics.com/Wifi_Adapter_Dongle_For_Raspberry_Pi/wifi-for-raspberry-pi-antenna) | 2.4 | E | ? | ? | ? |
 | [EDUP EP-AC1617](http://www.szedup.com/product-item/802-11ac-ac-dual-band-wifi-usb-adapter-new-design/) | 2.4 + 5 | I | ? | ? | ? |
 | [EDUP EP-MS1559](http://www.szedup.com/product-item/300m-wifi-adapter-antenna/) | 2.4 | E | ? | ? | ? |
