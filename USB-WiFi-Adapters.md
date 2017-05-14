@@ -1,8 +1,12 @@
 This page is a work-in-progress summary of test results for various USB adapters.
 
+In selecting future adapters, the most important two attributes for selection should be MIMO support and well supported drivers for the target kernel (ideally native drivers based on the mac80211 framework)
+
 For 802.11n and 802.11ac, the best speeds are obtained with adapters having at least 2x2 [MIMO] (https://en.wikipedia.org/wiki/MIMO) support (this might also be notated as 2T2R). 3x3 or 4x4 is even better, but those tend to be significantly more expensive.
 
-Since there is a lot of information to summarize here, the following table summarizes the right-hand columns for each adapter. "Support Level" is cumulative; e.g. level 3 implies 1 and 2.
+# Adapter compatibility matrix:
+
+Since there is a lot of information to summarize in the main table, the following tables are the keys for the right-hand compatibility columns:
 
 | Operating System | Kernel Version | Board Tested | Key |
 | ---------------- | -------------- | ------------ | --- |
