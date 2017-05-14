@@ -5,6 +5,7 @@ For 802.11n and 802.11ac, the best speeds are obtained with adapters having at l
 Since there is a lot of information to summarize here, the following table summarizes the right-hand columns for each adapter. "Support Level" is cumulative; e.g. level 3 implies 1 and 2.
 
 | Operating System | Kernel Version | Board Tested | Key |
+| ---------------- | -------------- | ------------ | --- |
 | Armbian "legacy" | 3.4.113 | NanoPi Neo | A1 |
 | Armbian "mainline" | 4.11.0 | NanoPi Neo | A2 |
 | Raspbian | 4.4 | RPi 3 | R1 |
