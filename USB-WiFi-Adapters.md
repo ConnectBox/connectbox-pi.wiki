@@ -8,12 +8,6 @@ For 802.11n and 802.11ac, the best speeds are obtained with adapters having at l
 
 Since there is a lot of information to summarize in the main table, the following tables are the keys for the right-hand compatibility columns:
 
-| Operating System | Kernel Version | Board Tested | Key |
-| ---------------- | -------------- | ------------ | --- |
-| Armbian "legacy" | 3.4.113 | NanoPi Neo | A1 |
-| Armbian "mainline" | 4.11.0 | NanoPi Neo | A2 |
-| Raspbian | 4.4 | RPi 3 | R1 |
-
 | Support Level | Description |
 | ------------- | ----------- |
 | 0             | Not detected as a network device (e.g. no drivers) |
@@ -22,6 +16,12 @@ Since there is a lot of information to summarize in the main table, the followin
 | 2             | Master mode works (e.g. iwconfig [dev] mode master |
 | 3             | Full hostapd support |
 | 3.1           | Same as 3, but requires custom hostapd build |
+
+| Operating System | Kernel Version | Board Tested | Key |
+| ---------------- | -------------- | ------------ | --- |
+| Armbian "legacy" | 3.4.113 | NanoPi Neo | **A1** |
+| Armbian "mainline" | 4.11.0 | NanoPi Neo | **A2** |
+| Raspbian | 4.4 | RPi 3 | **R1** |
 
 ## Tested adapters:
 
