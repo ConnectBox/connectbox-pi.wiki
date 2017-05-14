@@ -15,8 +15,8 @@ Since there is a lot of information to summarize here, the following table summa
 
 
 | Adapter | Bands | Antenna |
-| (Manufacturer & Model) | 2.4Ghz + 5Ghz | Int/Ext |
 | ------- | ----- | ------- |
+| (Manufacturer & Model) | 2.4Ghz + 5Ghz | Int/Ext |
 | TP-Link [TL-WN725N](#tp-link-tl-wn725n) | 2.4 | N |
 | TP-Link [TL-WDN4200](#tp-link-tl-wdn4200) | 2.4 + 5 | N |
 | TP-Link [TL-WN821N](http://www.tp-link.com/en/products/details/TL-WN821N.html) | 2.4 | N |
