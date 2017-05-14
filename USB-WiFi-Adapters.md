@@ -14,8 +14,8 @@ Since there is a lot of information to summarize here, the following table summa
 | 3.1           | Same as 3, but requires custom hostapd build |
 
 
-| Adapter | 2.4Ghz | 5Ghz | External Antenna |
-| ------------ | ----- | ------ | ---- | ---------------- |
+| Adapter | 2.4Ghz | 5Ghz | Antenna |
+| ------- | ------ | ---- | ------- |
 | TP-Link [TL-WN725N](#tp-link-tl-wn725n) | Y | N | N |
 | TP-Link [TL-WDN4200](#tp-link-tl-wdn4200) | Y | Y | N |
 | TP-Link [TL-WN821N](http://www.tp-link.com/en/products/details/TL-WN821N.html) | Y | N | N |
