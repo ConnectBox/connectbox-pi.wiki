@@ -17,8 +17,8 @@ The following is the work-in-progress test results of various USB adapters:
 
 ## TP-Link TL-WN725N
 
-Manufacturer Details: [TL-WN725N](http://www.tp-link.com/us/products/details/TL-WN725N.html) . 
-Chipset: RTL8188CUS (v1) or RTL8188EUS (v2) . 
-WikiDevi: [TP-LINK TL-WN725N v1](https://wikidevi.com/wiki/TP-LINK_TL-WN725N_v1), [TP-LINK TL-WN725N v2](https://wikidevi.com/wiki/TP-LINK_TL-WN725N_v2) . 
+Manufacturer Details: [TL-WN725N](http://www.tp-link.com/us/products/details/TL-WN725N.html)  
+Chipset: RTL8188CUS (v1) or RTL8188EUS (v2)  
+WikiDevi: [TP-LINK TL-WN725N v1](https://wikidevi.com/wiki/TP-LINK_TL-WN725N_v1), [TP-LINK TL-WN725N v2](https://wikidevi.com/wiki/TP-LINK_TL-WN725N_v2)  
 
 
