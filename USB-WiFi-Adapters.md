@@ -30,13 +30,21 @@ The following is the work-in-progress test results of various USB adapters:
 
 ## TP-Link TL-WDN4200
 
-**Manufacturer Details:** [TL-WDN4200](http://www.tp-link.com/en/products/details/TL-WDN4200.html)
-**Chipset:** [RT3573](https://www.mediatek.com/products/broadbandWifi/rt3573)
-**WikiDevi:** [TP-LINK TL-WDN4200](https://wikidevi.com/wiki/TP-LINK_TL-WDN4200)  
+**Manufacturer Details:** [TL-WDN4200](http://www.tp-link.com/en/products/details/TL-WDN4200.html)  
+**Chipset:** [RT3573](https://www.mediatek.com/products/broadbandWifi/rt3573)  
+**WikiDevi:** [TP-LINK TL-WDN4200](https://wikidevi.com/wiki/TP-LINK_TL-WDN4200)    
 
 | OS | Drivers | Master | hostapd |
 | -- | ------- | ------ | ------- |
 | Raspbian | Y | Y | Y |
 | Armbian (3.4.113-sun8i) | ? | ? | ? |
 | Armbian (4.11.0-sun8i) | Y | N | N |
+
+## TP-Link TL-WN821N
+
+**Manufacturer Details:** [TL-WN821N](http://www.tp-link.com/en/products/details/TL-WN821N.html)  
+**Chipset:** AR9001U-2NG (v1, v2), AR9002U-2NG (v3), RTL8192CU (v4), RTL8192EU (v5)
+**WikiDevi:** [TP-LINK TL-WN821N v1](https://wikidevi.com/wiki/TP-LINK_TL-WN821N_v1), [TP-LINK TL-WN821N v2](https://wikidevi.com/wiki/TP-LINK_TL-WN821N_v2), [TP-LINK TL-WN821N v3](https://wikidevi.com/wiki/TP-LINK_TL-WN821N_v3), [TP-LINK TL-WN821N v4](https://wikidevi.com/wiki/TP-LINK_TL-WN821N_v4), [TP-LINK TL-WN821N v5](https://wikidevi.com/wiki/TP-LINK_TL-WN821N_v5)   
+
+
 
