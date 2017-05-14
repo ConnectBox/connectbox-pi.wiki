@@ -2,7 +2,12 @@ This page is a work-in-progress summary of test results for various USB adapters
 
 For 802.11n and 802.11ac, the best speeds are obtained with adapters having at least 2x2 [MIMO] (https://en.wikipedia.org/wiki/MIMO) support (this might also be notated as 2T2R). 3x3 or 4x4 is even better, but those tend to be significantly more expensive.
 
-Since there is a lot of information to summarize here, the following table summarizes the test results for each adapters. The "support level" is cumulative; e.g. level 3 implies 1 and 2.
+Since there is a lot of information to summarize here, the following table summarizes the right-hand columns for each adapter. "Support Level" is cumulative; e.g. level 3 implies 1 and 2.
+
+| Operating System | Kernel Version | Board Tested | Key |
+| Armbian "legacy" | 3.4.113 | NanoPi Neo | A1 |
+| Armbian "mainline" | 4.11.0 | NanoPi Neo | A2 |
+| Raspbian | 4.4 | RPi 3 | R1 |
 
 | Support Level | Description |
 | ------------- | ----------- |
@@ -14,9 +19,9 @@ Since there is a lot of information to summarize here, the following table summa
 | 3.1           | Same as 3, but requires custom hostapd build |
 
 
-| Adapter | Bands | Antenna | Chipset | Armbian | Armbian | Raspbian |
+| Adapter | Bands | Antenna | Chipset |         |    OS   |          |
 | ------- | ----- | ------- | ------- | ------- | ------- | -------- | 
-| Mfr. & Model | Ghz | Int/Ext |  | 3.4.113 | 4.11.0 | 4.4      |
+| Mfr. & Model | Ghz | Int/Ext |  | A1 | A2 | R1 |
 | [TP-Link TL-WN725N](http://www.tp-link.com/us/products/details/TL-WN725N.html) v2 | 2.4 | I | RTL8188EUS | ? | ? | ? |
 | [TP-Link TL-WDN4200](http://www.tp-link.com/en/products/details/TL-WDN4200.html) | 2.4 + 5 | I | RT3573 | ? | ? | ? |
 | [TP-Link TL-WN821N](http://www.tp-link.com/en/products/details/TL-WN821N.html) v5 | 2.4 | I | RTL8192EU | ? | ? | ? |
