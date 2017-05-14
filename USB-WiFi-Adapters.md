@@ -16,7 +16,7 @@ Since there is a lot of information to summarize here, the following table summa
 
 | Adapter | Bands | Antenna | Chipset | Armbian | Armbian | Raspbian |
 | ------- | ----- | ------- | ------- | ------- | ------- | -------- | 
-| Mfr. & Model | Ghz | Int/Ext | 3.4.113 | 4.11.0 | 4.4      |
+| Mfr. & Model | Ghz | Int/Ext |  | 3.4.113 | 4.11.0 | 4.4      |
 | [TP-Link TL-WN725N](http://www.tp-link.com/us/products/details/TL-WN725N.html) v2 | 2.4 | I | RTL8188EUS | ? | ? | ? |
 | [TP-Link TL-WDN4200](http://www.tp-link.com/en/products/details/TL-WDN4200.html) | 2.4 + 5 | I | RT3573 | ? | ? | ? |
 | [TP-Link TL-WN821N](http://www.tp-link.com/en/products/details/TL-WN821N.html) v5 | 2.4 | I | RTL8192EU | ? | ? | ? |
