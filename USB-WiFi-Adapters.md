@@ -14,19 +14,19 @@ Since there is a lot of information to summarize here, the following table summa
 | 3.1           | Same as 3, but requires custom hostapd build |
 
 
-| Adapter | 2.4Ghz | 5Ghz | Antenna |
-| ------- | ------ | ---- | ------- |
-| TP-Link [TL-WN725N](#tp-link-tl-wn725n) | Y | N | N |
-| TP-Link [TL-WDN4200](#tp-link-tl-wdn4200) | Y | Y | N |
-| TP-Link [TL-WN821N](http://www.tp-link.com/en/products/details/TL-WN821N.html) | Y | N | N |
-| ANEWKODI [600Mbps Wifi](http://anewkodi.com/?product=network-adapter-usb-wi-fi-dongle-adapter-600mbps) | Y | Y | Y |
-| Panda Wireless [PAU03](http://www.pandawireless.com/pandaUltra.htm) | Y | N | N |
-| Premiertek [PT-8811AU](http://www.premiertek.net/products/networking/PT-8811AU.html) | Y | Y | N |
-| D-Link [DWA-171](http://www.dlink.com/uk/en/products/dwa-171-wireless-ac-dual-band-usb-adapter) | Y | Y | N |
-| Edimax [EW-7811Un](http://us.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/us/wireless_adapters_n150/ew-7811un/) | Y | N | N |
-| Canakit [RPi WiFi](https://www.canakit.com/raspberry-pi-wifi.html) | Y | N | N | RT5370 |
-| Detroit DIY [WiFi Dongle](http://detroit-electronics.com/Wifi_Adapter_Dongle_For_Raspberry_Pi/wifi-for-raspberry-pi-antenna) | Y | N | Y |
-| EDUP [EP-AC1617](http://www.szedup.com/product-item/802-11ac-ac-dual-band-wifi-usb-adapter-new-design/) | Y | Y | N |
-| EDUP [EP-MS1559](http://www.szedup.com/product-item/300m-wifi-adapter-antenna/) | Y | N | Y |
+| Adapter | Bands | Antenna |
+| ------- | ----- | ---- | ------- |
+| TP-Link [TL-WN725N](#tp-link-tl-wn725n) | 2.4 | N |
+| TP-Link [TL-WDN4200](#tp-link-tl-wdn4200) | 2.4/5 | N |
+| TP-Link [TL-WN821N](http://www.tp-link.com/en/products/details/TL-WN821N.html) | 2.4 | N |
+| ANEWKODI [600Mbps Wifi](http://anewkodi.com/?product=network-adapter-usb-wi-fi-dongle-adapter-600mbps) | 2.4/5 | Y |
+| Panda Wireless [PAU03](http://www.pandawireless.com/pandaUltra.htm) | 2.4 | N |
+| Premiertek [PT-8811AU](http://www.premiertek.net/products/networking/PT-8811AU.html) | 2.4/5 | N |
+| D-Link [DWA-171](http://www.dlink.com/uk/en/products/dwa-171-wireless-ac-dual-band-usb-adapter) | 2.4/5 | N |
+| Edimax [EW-7811Un](http://us.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/us/wireless_adapters_n150/ew-7811un/) | 2.4 | N |
+| Canakit [RPi WiFi](https://www.canakit.com/raspberry-pi-wifi.html) | 2.4 | N | RT5370 |
+| Detroit DIY [WiFi Dongle](http://detroit-electronics.com/Wifi_Adapter_Dongle_For_Raspberry_Pi/wifi-for-raspberry-pi-antenna) | 2.4 | Y |
+| EDUP [EP-AC1617](http://www.szedup.com/product-item/802-11ac-ac-dual-band-wifi-usb-adapter-new-design/) | 2.4/5 | N |
+| EDUP [EP-MS1559](http://www.szedup.com/product-item/300m-wifi-adapter-antenna/) | 2.4 | Y |
 
 
