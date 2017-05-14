@@ -2,7 +2,7 @@ This page is a work-in-progress summary of test results for various USB adapters
 
 For 802.11n and 802.11ac, the best speeds are obtained with adapters having at least 2x2 [MIMO] (https://en.wikipedia.org/wiki/MIMO) support (this might also be notated as 2T2R). 3x3 or 4x4 is even better, but those tend to be significantly more expensive.
 
-Since there is a lot of information to summarize here, the following table summarizes the test results for each adapters. The "support level" is cumulative; e.g. level 3 implies 1 and 1.
+Since there is a lot of information to summarize here, the following table summarizes the test results for each adapters. The "support level" is cumulative; e.g. level 3 implies 1 and 2.
 
 | Support Level | Description |
 | ------------- | ----------- |
@@ -14,20 +14,20 @@ Since there is a lot of information to summarize here, the following table summa
 | 3.1           | Same as 3, but requires custom hostapd build |
 
 
-| Adapter | Bands | Antenna |
-| ------- | ----- | ------- |
-| (Manufacturer & Model) | 2.4Ghz + 5Ghz | Int/Ext |
-| TP-Link [TL-WN725N](#tp-link-tl-wn725n) | 2.4 | I |
-| TP-Link [TL-WDN4200](#tp-link-tl-wdn4200) | 2.4 + 5 | I |
-| TP-Link [TL-WN821N](http://www.tp-link.com/en/products/details/TL-WN821N.html) | 2.4 | I |
-| ANEWKODI [600Mbps Wifi](http://anewkodi.com/?product=network-adapter-usb-wi-fi-dongle-adapter-600mbps) | 2.4 + 5 | E |
-| Panda Wireless [PAU03](http://www.pandawireless.com/pandaUltra.htm) | 2.4 | I |
-| Premiertek [PT-8811AU](http://www.premiertek.net/products/networking/PT-8811AU.html) | 2.4 + 5 | I |
-| D-Link [DWA-171](http://www.dlink.com/uk/en/products/dwa-171-wireless-ac-dual-band-usb-adapter) | 2.4 + 5 | I |
-| Edimax [EW-7811Un](http://us.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/us/wireless_adapters_n150/ew-7811un/) | 2.4 | I |
-| Canakit [RPi WiFi](https://www.canakit.com/raspberry-pi-wifi.html) | 2.4 | I | RT5370 |
-| Detroit DIY [WiFi Dongle](http://detroit-electronics.com/Wifi_Adapter_Dongle_For_Raspberry_Pi/wifi-for-raspberry-pi-antenna) | 2.4 | E |
-| EDUP [EP-AC1617](http://www.szedup.com/product-item/802-11ac-ac-dual-band-wifi-usb-adapter-new-design/) | 2.4 + 5 | I |
-| EDUP [EP-MS1559](http://www.szedup.com/product-item/300m-wifi-adapter-antenna/) | 2.4 | E |
+| Adapter | Bands | Antenna | Armbian       | Armbian      | Raspbian |
+| ------- | ----- | ------- | 3.4.113-sun8i | 4.11.0-sun8i | 4.4      |
+| (Manufacturer & Model) | 2.4Ghz + 5Ghz | Int/Ext | ? | ? | ? |
+| [TP-Link TL-WN725N](http://www.tp-link.com/us/products/details/TL-WN725N.html) | 2.4 | I | ? | ? | ? |
+| [TP-Link TL-WDN4200](http://www.tp-link.com/en/products/details/TL-WDN4200.html) | 2.4 + 5 | I | ? | ? | ? |
+| [TP-Link TL-WN821N](http://www.tp-link.com/en/products/details/TL-WN821N.html) | 2.4 | I | ? | ? | ? |
+| [ANEWKODI 600Mbps Wifi](http://anewkodi.com/?product=network-adapter-usb-wi-fi-dongle-adapter-600mbps) | 2.4 + 5 | E | ? | ? | ? |
+| [Panda Wireless PAU03](http://www.pandawireless.com/pandaUltra.htm) | 2.4 | I | ? | ? | ? |
+| [Premiertek PT-8811AU](http://www.premiertek.net/products/networking/PT-8811AU.html) | 2.4 + 5 | I | ? | ? | ? |
+| [D-Link DWA-171](http://www.dlink.com/uk/en/products/dwa-171-wireless-ac-dual-band-usb-adapter) | 2.4 + 5 | I | ? | ? | ? |
+| [Edimax EW-7811Un](http://us.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/us/wireless_adapters_n150/ew-7811un/) | 2.4 | I | ? | ? | ? |
+| [Canakit RPi WiFi](https://www.canakit.com/raspberry-pi-wifi.html) | 2.4 | I | RT5370 | ? | ? | ? |
+| [Detroit DIY WiFi Dongle](http://detroit-electronics.com/Wifi_Adapter_Dongle_For_Raspberry_Pi/wifi-for-raspberry-pi-antenna) | 2.4 | E | ? | ? | ? |
+| [EDUP EP-AC1617](http://www.szedup.com/product-item/802-11ac-ac-dual-band-wifi-usb-adapter-new-design/) | 2.4 + 5 | I | ? | ? | ? |
+| [EDUP EP-MS1559](http://www.szedup.com/product-item/300m-wifi-adapter-antenna/) | 2.4 | E | ? | ? | ? |
 
 
