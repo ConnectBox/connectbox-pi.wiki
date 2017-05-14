@@ -14,9 +14,9 @@ Since there is a lot of information to summarize here, the following table summa
 | 3.1           | Same as 3, but requires custom hostapd build |
 
 
-| Adapter | Bands | Antenna | Armbian       | Armbian      | Raspbian |
-| ------- | ----- | ------- | 3.4.113-sun8i | 4.11.0-sun8i | 4.4      |
-| (Manufacturer & Model) | 2.4Ghz + 5Ghz | Int/Ext | ? | ? | ? |
+| Adapter | Bands | Antenna | Armbian | Armbian | Raspbian |
+| ------- | ----- | ------- | ------- | ------- | -------- | 
+| (Manufacturer & Model) | 2.4Ghz + 5Ghz | Int/Ext | 3.4.113-sun8i | 4.11.0-sun8i | 4.4      |
 | [TP-Link TL-WN725N](http://www.tp-link.com/us/products/details/TL-WN725N.html) | 2.4 | I | ? | ? | ? |
 | [TP-Link TL-WDN4200](http://www.tp-link.com/en/products/details/TL-WDN4200.html) | 2.4 + 5 | I | ? | ? | ? |
 | [TP-Link TL-WN821N](http://www.tp-link.com/en/products/details/TL-WN821N.html) | 2.4 | I | ? | ? | ? |
