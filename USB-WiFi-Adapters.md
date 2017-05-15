@@ -37,7 +37,7 @@ Since there is a lot of information to summarize in the main table, the followin
 | [Premiertek PT-8811AU](http://www.premiertek.net/products/networking/PT-8811AU.html) | 2.4 + 5 | I | ? |  RTL8811AU | 0 | 0 | 0 |
 | [TP-Link TL-WDN4200](http://www.tp-link.com/en/products/details/TL-WDN4200.html) | 2.4 + 5 | I | ? |  [RT3573](https://www.mediatek.com/products/broadbandWifi/rt3573) | 1 | 0 | 3 |
 | [TP-Link TL-WN725N](http://www.tp-link.com/us/products/details/TL-WN725N.html) v2 | 2.4 | I | ? |  RTL8188EUS | 2 | 3 | 2 |
-| [TP-Link TL-WN821N](http://www.tp-link.com/en/products/details/TL-WN821N.html) v5 | 2.4 | I | ? |  RTL8192EU | 0 | 0 | 0 |
+| [TP-Link TL-WN821N](http://www.tp-link.com/en/products/details/TL-WN821N.html) v5 | 2.4 | I | ? |  [RTL8192EU](http://www.realtek.com/products/productsView.aspx?Langid=1&PNid=21&PFid=48&Level=5&Conn=4&ProdID=369) | 0 | 0 | 0 |
 
 ## MIMO notes:
 
