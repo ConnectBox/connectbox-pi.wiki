@@ -25,8 +25,8 @@ Since there is a lot of information to summarize in the main table, the followin
 
 ## Tested adapters:
 
-| Adapter | Bands | Antenna | MIMO | Chipset |         |    OS   |          |
-| ------- | ----- | ------- | ---- | ------- | ------- | ------- | -------- | 
+| Adapter | Bands | Ant. | MIMO | Chipset |         |    OS   |          |
+| ------- | ----- | ---- | ---- | ------- | ------- | ------- | -------- | 
 | Mfr. & Model | Ghz | Int/Ext | nTnR |  | A1 | A2 | R1 |
 | [ANEWKODI 600Mbps Wifi](http://anewkodi.com/?product=network-adapter-usb-wi-fi-dongle-adapter-600mbps) | 2.4 + 5 | E | ? | RTL8821AU | 0 | 0 | 0 |
 | [Canakit RPi WiFi](https://www.canakit.com/raspberry-pi-wifi.html) | 2.4 | I | ? |  [RT5370](https://www.mediatek.com/products/broadbandWifi/rt5370) | 1 | 1 | 3 |
