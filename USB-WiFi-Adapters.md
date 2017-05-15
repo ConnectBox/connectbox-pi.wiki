@@ -31,10 +31,10 @@ Since there is a lot of information to summarize in the main table, the followin
 | [ANEWKODI 600Mbps Wifi](http://anewkodi.com/?product=network-adapter-usb-wi-fi-dongle-adapter-600mbps) | 2.4 + 5 | E | ? | RTL8821AU | 0 | 0 | 0 |
 | [Canakit RPi WiFi](https://www.canakit.com/raspberry-pi-wifi.html) | 2.4 | I | ? |  [RT5370](https://www.mediatek.com/products/broadbandWifi/rt5370) | 1 | 1 | 3 |
 | [Detroit DIY WiFi Dongle](http://detroit-electronics.com/Wifi_Adapter_Dongle_For_Raspberry_Pi/wifi-for-raspberry-pi-antenna) | 2.4 | E | ? |  [RT5370](https://www.mediatek.com/products/broadbandWifi/rt5370) | 1 | 1 | 3 |
-| [D-Link DWA-171](http://www.dlink.com/uk/en/products/dwa-171-wireless-ac-dual-band-usb-adapter) | 2.4 + 5 | I | ? |  RTL8811AU | 0 | 0 | 0 |
+| [D-Link DWA-171](http://www.dlink.com/uk/en/products/dwa-171-wireless-ac-dual-band-usb-adapter) | 2.4 + 5 | I | ? |  [RTL8811AU](http://www.realtek.com/products/productsView.aspx?Langid=1&PNid=21&PFid=57&Level=5&Conn=4&ProdID=400) | 0 | 0 | 0 |
 | [EDUP EP-MS1559](http://www.szedup.com/product-item/300m-wifi-adapter-antenna/) | 2.4 | E | ? |  RTL8192U | 1 | 1 | 3 |
 | [Panda Wireless PAU03](http://www.pandawireless.com/pandaUltra.htm) | 2.4 | I | ? |  [RT3070](https://www.mediatek.com/products/broadbandWifi/rt3070) | 1 | 1 | 3 |
-| [Premiertek PT-8811AU](http://www.premiertek.net/products/networking/PT-8811AU.html) | 2.4 + 5 | I | ? |  RTL8811AU | 0 | 0 | 0 |
+| [Premiertek PT-8811AU](http://www.premiertek.net/products/networking/PT-8811AU.html) | 2.4 + 5 | I | ? |  [RTL8811AU](http://www.realtek.com/products/productsView.aspx?Langid=1&PNid=21&PFid=57&Level=5&Conn=4&ProdID=400) | 0 | 0 | 0 |
 | [TP-Link TL-WDN4200](http://www.tp-link.com/en/products/details/TL-WDN4200.html) | 2.4 + 5 | I | ? |  [RT3573](https://www.mediatek.com/products/broadbandWifi/rt3573) | 1 | 0 | 3 |
 | [TP-Link TL-WN725N](http://www.tp-link.com/us/products/details/TL-WN725N.html) v2 | 2.4 | I | ? |  RTL8188EUS | 2 | 3 | 2 |
 | [TP-Link TL-WN821N](http://www.tp-link.com/en/products/details/TL-WN821N.html) v5 | 2.4 | I | ? |  [RTL8192EU](http://www.realtek.com/products/productsView.aspx?Langid=1&PNid=21&PFid=48&Level=5&Conn=4&ProdID=369) | 0 | 0 | 0 |
