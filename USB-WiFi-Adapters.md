@@ -39,4 +39,6 @@ Since there is a lot of information to summarize in the main table, the followin
 | [TP-Link TL-WN725N](http://www.tp-link.com/us/products/details/TL-WN725N.html) v2 | 2.4 | I | RTL8188EUS | 2 | 3 | 2 |
 | [TP-Link TL-WN821N](http://www.tp-link.com/en/products/details/TL-WN821N.html) v5 | 2.4 | I | RTL8192EU | 0 | 0 | 0 |
 
+## Driver notes:
 
+The Raspberry Pi was tested with gnab's [RTL8812AU](https://github.com/gnab/rtl8812au) driver installed, which seems to pick up quite a few chipsets that might otherwise not work with mainline kernels. Also, igor's [hostapd](https://github.com/igorpecovnik/lib/blob/next/bin/hostapd24.tgz) was installed over the default hostapd (see [this comment](https://github.com/gnab/rtl8812au/issues/6#issuecomment-71313850), and [this one](https://github.com/gnab/rtl8812au/issues/6#issuecomment-71318947) for details).
