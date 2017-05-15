@@ -39,6 +39,21 @@ Since there is a lot of information to summarize in the main table, the followin
 | [TP-Link TL-WN725N](http://www.tp-link.com/us/products/details/TL-WN725N.html) v2 | 2.4 | I | ? |  RTL8188EUS | 2 | 3 | 2 |
 | [TP-Link TL-WN821N](http://www.tp-link.com/en/products/details/TL-WN821N.html) v5 | 2.4 | I | ? |  RTL8192EU | 0 | 0 | 0 |
 
+## MIMO notes:
+
+MIMO configuration is not always detailed by the manufacturer, but if the card supports 802.11n, it can be probably be assumed as follows:
+
+| Advertised Speed @2.4Ghz | Probable MIMO configuration |
+| ------------------------ | --------------------------- | 
+| 150Mbit/s                | 1T1R                        |
+| 300Mbit/s                | 2T2R                        |
+| 450Mbit/s                | 3T3R                        |
+| 600Mbit/s                | 4T4R                        |
+
+Of course, marketing documents reflect ideal conditions - in practice, achievable data rates are about 25-30% of what is advertised.
+
+A much more useful and detailed chart about data rates can be found on Wikipedia (see "Modulation and coding schemes" here: https://en.wikipedia.org/wiki/IEEE_802.11n-2009)
+
 ## Driver notes:
 
 The Raspberry Pi was tested with gnab's [RTL8812AU](https://github.com/gnab/rtl8812au) driver installed, which seems to pick up quite a few chipsets that might otherwise not work with mainline kernels. Also, igor's [hostapd](https://github.com/igorpecovnik/lib/blob/next/bin/hostapd24.tgz) was installed over the default hostapd (see [this comment](https://github.com/gnab/rtl8812au/issues/6#issuecomment-71313850), and [this one](https://github.com/gnab/rtl8812au/issues/6#issuecomment-71318947) for details), without which hostapd didn't work with the RTL8812AU driver.
