@@ -50,7 +50,7 @@ MIMO configuration is not always detailed by the manufacturer, but if the card s
 | 450Mbit/s                | 3T3R                        |
 | 600Mbit/s                | 4T4R                        |
 
-Of course, marketing documents reflect ideal conditions - in practice, achievable TCP/IP data rates are about 25-30% of what is advertised.
+Of course, marketing documents reflect ideal conditions - in practice, achievable TCP/IP data rates are about 25-30% of what is advertised. This appears to be a combination of poor driver support for wide channels and short guard intervals, as well as interference on 2.4Ghz in general.
 
 A much more useful and detailed chart about data rates can be found on Wikipedia (see "Modulation and coding schemes" here: https://en.wikipedia.org/wiki/IEEE_802.11n-2009)
 
