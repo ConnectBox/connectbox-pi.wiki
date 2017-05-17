@@ -52,3 +52,9 @@ MIMO configuration is not always detailed by the manufacturer, but if the card s
 Of course, marketing documents reflect ideal conditions - in practice, achievable TCP/IP data rates are about 25-30% of what is advertised. This appears to be a combination of poor driver support for wide channels and short guard intervals, as well as interference on 2.4Ghz in general.
 
 A much more useful and detailed chart about data rates can be found on Wikipedia (see "Modulation and coding schemes" here: https://en.wikipedia.org/wiki/IEEE_802.11n-2009)
+
+## Driver notes:
+
+WikiDevi has an _excellent_ driver compatibility matrix that doesn't immediately show up in Google. It seems to be pretty up-to-date:
+https://wikidevi.com/wiki/Wireless_adapters/Chipset_table
+
