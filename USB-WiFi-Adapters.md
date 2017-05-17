@@ -56,5 +56,8 @@ A much more useful and detailed chart about data rates can be found on Wikipedia
 ## Driver notes:
 
 WikiDevi has an _excellent_ driver compatibility matrix that doesn't immediately show up in Google. It seems to be pretty up-to-date:
+https://wikidevi.com/wiki/Category:Linux_driver/802dot11
+
+Related, a slightly out-of-date table on the same site:
 https://wikidevi.com/wiki/Wireless_adapters/Chipset_table
 
