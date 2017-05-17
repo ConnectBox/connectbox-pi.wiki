@@ -20,7 +20,7 @@ Since there is a lot of information to summarize in the main table, the followin
 | ---------------- | -------------- | ------------ | --- |
 | Armbian "legacy" | 3.4.113 | NanoPi Neo | **A1** |
 | Armbian "mainline" | 4.11.0 | NanoPi Neo | **A2** |
-| Raspbian | 4.4 | RPi 3 | **R1** |
+| Raspbian | 4.9 | RPi 3 | **R1** |
 
 ## Tested adapters:
 
@@ -52,7 +52,3 @@ MIMO configuration is not always detailed by the manufacturer, but if the card s
 Of course, marketing documents reflect ideal conditions - in practice, achievable TCP/IP data rates are about 25-30% of what is advertised. This appears to be a combination of poor driver support for wide channels and short guard intervals, as well as interference on 2.4Ghz in general.
 
 A much more useful and detailed chart about data rates can be found on Wikipedia (see "Modulation and coding schemes" here: https://en.wikipedia.org/wiki/IEEE_802.11n-2009)
-
-## Driver notes:
-
-The Raspberry Pi was tested with gnab's [RTL8812AU](https://github.com/gnab/rtl8812au) driver installed, which seems to pick up quite a few chipsets that might otherwise not work with mainline kernels. Also, igor's [hostapd](https://github.com/igorpecovnik/lib/blob/next/bin/hostapd24.tgz) was installed over the default hostapd (see [this comment](https://github.com/gnab/rtl8812au/issues/6#issuecomment-71313850), and [this one](https://github.com/gnab/rtl8812au/issues/6#issuecomment-71318947) for details), without which hostapd didn't work with the RTL8812AU driver.
