@@ -11,11 +11,10 @@ Since there is a lot of information to summarize in the main table, the followin
 | Support Level | Description |
 | ------------- | ----------- |
 | 0             | Not detected as a network device (e.g. no drivers) |
-| 1             | Card is detected and functions as a WiFi client |
-| 1.1           | Same as 1, but requires custom driver build |
-| 2             | Master mode works (e.g. iwconfig [dev] mode master |
-| 3             | Full hostapd support |
-| 3.1           | Same as 3, but requires custom hostapd build |
+| 1             | Card is detected and functions as a WiFi client (a requires custom driver)|
+| 2             | Master mode works (e.g. iwconfig [dev] mode master  (b requires custom driver)|
+| 3             | Full hostapd support  (c requires hostapd mods)|
+| ex: 3abc      | Card works fully, but requires custom drivers for any functionality as well as a modified hostapd |
 
 | Operating System | Kernel Version | Board Tested | Key |
 | ---------------- | -------------- | ------------ | --- |
