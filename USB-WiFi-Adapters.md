@@ -43,6 +43,7 @@ Since there is a lot of information to summarize in the main table, the followin
 | [Detroit DIY WiFi Dongle](http://detroit-electronics.com/Wifi_Adapter_Dongle_For_Raspberry_Pi/wifi-for-raspberry-pi-antenna) | 2.4 | E | ? |  [RT5370](https://www.mediatek.com/products/broadbandWifi/rt5370) | 1 | 1 | 3 |
 | [D-Link DWA-171](http://www.dlink.com/uk/en/products/dwa-171-wireless-ac-dual-band-usb-adapter) | 2.4 + 5 | I | ? |  [RTL8811AU](http://www.realtek.com/products/productsView.aspx?Langid=1&PNid=21&PFid=57&Level=5&Conn=4&ProdID=400) | 0 | 0 | 0 |
 | [EDUP EP-MS1559](http://www.szedup.com/product-item/300m-wifi-adapter-antenna/) | 2.4 | E | 2T2R |  RTL8192CU | 1 | 1 | 3 |
+| [EP-DB1301](http://www.szedup.com/product-item/2-4ghz5-8ghz-dual-band-wifi-usb-adapter/) | 2.4 + 5 | I | 2T2R | RT3572 | ? | ? | ? |
 | [Panda Wireless PAU03](http://www.pandawireless.com/pandaUltra.htm) | 2.4 | I | ? |  [RT3070](https://www.mediatek.com/products/broadbandWifi/rt3070) | 1 | 1 | 3 |
 | [Premiertek PT-8811AU](http://www.premiertek.net/products/networking/PT-8811AU.html) | 2.4 + 5 | I | ? |  [RTL8811AU](http://www.realtek.com/products/productsView.aspx?Langid=1&PNid=21&PFid=57&Level=5&Conn=4&ProdID=400) | 0 | 0 | 0 |
 | [TP-Link TL-WDN4200](http://www.tp-link.com/en/products/details/TL-WDN4200.html) | 2.4 + 5 | I | 3T3R |  [RT3573](https://www.mediatek.com/products/broadbandWifi/rt3573) | 1 | 0 | 3 |
