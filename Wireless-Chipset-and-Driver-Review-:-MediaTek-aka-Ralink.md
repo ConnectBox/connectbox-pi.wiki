@@ -33,21 +33,21 @@ From https://github.com/torvalds/linux/blob/master/drivers/net/wireless/ralink/r
 
 See https://wikidevi.com/wiki/Ralink
 
-RT2571 bg. Exclude
-RT2572 bg. Exclude
-RT2571W a/bg. Exclude
-RT2573 bg. Exclude
-RT2671 bg. Exclude
+RT2571 bg. Exclude  
+RT2572 bg. Exclude  
+RT2571W a/bg. Exclude  
+RT2573 bg. Exclude  
+RT2671 bg. Exclude  
 
-RT2770 bgn 1x2:2. Exclude
-RT2870 bgn 2x3:2. ** Candidate **
-RT3070 bgn 1x1:1. Exclude
-RT3071 bgn 1x2:2. Exclude
-RT3072 bgn 2x2:2. ** Candidate **
-RT3370 bgn 1x1:1. Exclude
-RT3572 abgn 2x2:2. ** Candidate **
-RT3573 abgn 3x3:3. ** Candidate **
-RT5370 bgn 1x1:1. Exclude
-RT5572 abgn 2x2:2. ** Candidate **
+RT2770 bgn 1x2:2. Exclude  
+RT2870 bgn 2x3:2. ** Candidate **  
+RT3070 bgn 1x1:1. Exclude  
+RT3071 bgn 1x2:2. Exclude  
+RT3072 bgn 2x2:2. ** Candidate **  
+RT3370 bgn 1x1:1. Exclude  
+RT3572 abgn 2x2:2. ** Candidate **  
+RT3573 abgn 3x3:3. ** Candidate **  
+RT5370 bgn 1x1:1. Exclude  
+RT5572 abgn 2x2:2. ** Candidate **  
 
 
