@@ -13,7 +13,7 @@ For 802.11n and 802.11ac, the best speeds are obtained with adapters having at l
 
 ### Mediatek
 
-A comprehensive analysis of the drivers available in the linux kernel ~v4.12 suggests that the only good candidates among Mediatek chipsets are the RT2870, RT3072 and possibly the experimental RT3572, RT5572
+A comprehensive analysis of the drivers available in the linux kernel ~v4.12 suggests that the only good candidates among Mediatek chipsets are the RT2870, RT3072 and possibly the experimental RT3572, RT5572. Further the RT2870 is nearly 10 years old and all adapters based on the chipset appear to be EOL.
 
 # Adapter compatibility matrix:
 
