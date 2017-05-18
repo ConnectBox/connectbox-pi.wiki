@@ -71,6 +71,8 @@ Using info mostly from [WikiDevi](https://wikidevi.com/wiki/Realtek) and [Linux 
 
 # 5. Driver supports AP mode
 
+Using some info from [WikiDevi 802.11 driver page](https://wikidevi.com/wiki/Category:Linux_driver/802dot11)
+
 ## rtl8712 (rtl8192su)
 
 AP mode is [unsupported](https://wikidevi.com/wiki/R8712u)
@@ -92,4 +94,5 @@ Error for wireless request "Set Mode" (8B06) :
 
 ## rtl8xxxu
  
-TBD
+Does not appear to support AP mode (per
+[Jes Sorensen’s Nov 2016 preso](https://www.linuxplumbersconf.org/2016/ocw/system/presentations/4089/original/2016-11-02-rtl8xxxu-presentation.pdf and commits since the preso in [Torvalds tree](https://github.com/torvalds/linux/commits/master/drivers/net/wireless/realtek/rtl8xxxu)
