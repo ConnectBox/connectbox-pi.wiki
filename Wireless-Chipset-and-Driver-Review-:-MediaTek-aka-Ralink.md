@@ -12,22 +12,22 @@ We will consider chipsets that meet the following criteria:
 
 From https://github.com/torvalds/linux/blob/master/drivers/net/wireless/ralink/rt2x00/Kconfig
 
-> config RT2500USB
->  Supported chips: RT2571 & RT2572.
-> config RT73USB
->  Supported chips: RT2571W, RT2573 & RT2671.
-> config RT2800USB
->  Supported chips: RT2770, RT2870 & RT3070, RT3071 & RT3072
-> config RT2800USB_RT33XX
->  Supported chips: RT3370
-> config RT2800USB_RT35XX
->  Supported chips: RT3572
-> config RT2800USB_RT3573
->  enables support for RT3573 chipset
-> config RT2800USB_RT53XX
->  Supported chips: RT5370
-> config RT2800USB_RT55XX
->  Supported chips: RT5572
+> config RT2500USB  
+>  Supported chips: RT2571 & RT2572.  
+> config RT73USB  
+>  Supported chips: RT2571W, RT2573 & RT2671.  
+> config RT2800USB  
+>  Supported chips: RT2770, RT2870 & RT3070, RT3071 & RT3072  
+> config RT2800USB_RT33XX  
+>  Supported chips: RT3370  
+> config RT2800USB_RT35XX  
+>  Supported chips: RT3572  
+> config RT2800USB_RT3573  
+>  enables support for RT3573 chipset  
+> config RT2800USB_RT53XX  
+>  Supported chips: RT5370  
+> config RT2800USB_RT55XX  
+>  Supported chips: RT5572  
 
 ## Chipset  support
 
