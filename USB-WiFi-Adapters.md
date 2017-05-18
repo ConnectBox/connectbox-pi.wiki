@@ -2,7 +2,7 @@ This page is a work-in-progress summary of test results for various USB adapters
 
 ## Adapter Criteria
 
-* Good support in upstream kernel (e.g. compatible with hostapd)
+* Good support in upstream kernel (also compatible with hostapd... implied mac80211-based driver?)
 * 802.11n with 2x2 or better MIMO support
 * < $15 and not EOL
 
