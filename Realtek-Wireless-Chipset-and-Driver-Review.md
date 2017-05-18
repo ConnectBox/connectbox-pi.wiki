@@ -8,9 +8,11 @@ We will consider chipsets that meet the following criteria:
 4. USB form factor
 5. Driver supporting AP (Master mode)
 
-Note: The driver and chipset generally share the same name.
+**tldr; there are no realtek chipsets that currently meet these criteria**
 
 # 1. Driver support in the current kernel
+
+Note: The driver and chipset generally share the same name.
 
 ```
 
