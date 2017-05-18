@@ -11,6 +11,10 @@ Good support in upstream is almost critical so that we don't need to build - and
 
 For 802.11n and 802.11ac, the best speeds are obtained with adapters having at least 2x2 [MIMO] (https://en.wikipedia.org/wiki/MIMO) support (this might also be notated as 2T2R). 3x3 or 4x4 is even better, but those tend to be significantly more expensive.
 
+### Mediatek
+
+A comprehensive analysis of the drivers available in the linux kernel ~v4.12 suggests that the only good candidates among Mediatek based adapters are the RT2870, RT3072 and possibly the experimental RT3572, RT5572
+
 # Adapter compatibility matrix:
 
 Since there is a lot of information to summarize in the main table, the following tables are the keys for the right-hand compatibility columns:
