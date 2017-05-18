@@ -4,7 +4,7 @@ This page is a work-in-progress summary of test results for various USB adapters
 
 * Good support in upstream kernel (e.g. compatible with hostapd)
 * 802.11n with 2x2 or better MIMO support
-* < $15
+* < $15 and not EOL
 
 Good support in upstream is almost critical so that we don't need to build - and more importantly maintain -
  drivers.
@@ -13,7 +13,7 @@ For 802.11n and 802.11ac, the best speeds are obtained with adapters having at l
 
 ### Mediatek
 
-A comprehensive analysis of the drivers available in the linux kernel ~v4.12 suggests that the only good candidates among Mediatek based adapters are the RT2870, RT3072 and possibly the experimental RT3572, RT5572
+A comprehensive analysis of the drivers available in the linux kernel ~v4.12 suggests that the only good candidates among Mediatek chipsets are the RT2870, RT3072 and possibly the experimental RT3572, RT5572
 
 # Adapter compatibility matrix:
 
