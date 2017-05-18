@@ -50,4 +50,10 @@ RT3573 abgn 3x3:3. **Candidate**
 RT5370 bgn 1x1:1. Exclude  
 RT5572 abgn 2x2:2. **Candidate**  
 
+## AP  support
+
+Using https://wikidevi.com/wiki/Category:Linux_driver/802dot11
+
+Rt2800usb (candidates  RT2870, RT3072, RT3572, RT3573, RT5572) **supported**
+
 
