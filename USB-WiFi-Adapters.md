@@ -47,7 +47,7 @@ Since there is a lot of information to summarize in the main table, the followin
 | [Panda Wireless PAU03](http://www.pandawireless.com/pandaUltra.htm) | 2.4 | I | ? |  [RT3070](https://www.mediatek.com/products/broadbandWifi/rt3070) | 1 | 3 | 3 |
 | [Premiertek PT-8811AU](http://www.premiertek.net/products/networking/PT-8811AU.html) | 2.4 + 5 | I | ? |  [RTL8811AU](http://www.realtek.com/products/productsView.aspx?Langid=1&PNid=21&PFid=57&Level=5&Conn=4&ProdID=400) | 0 | 0 | 0 |
 | [TP-Link TL-WDN4200](http://www.tp-link.com/en/products/details/TL-WDN4200.html) | 2.4 + 5 | I | 3T3R |  [RT3573](https://www.mediatek.com/products/broadbandWifi/rt3573) | 1 | 3 | 3 |
-| [TP-Link TL-WN725N](http://www.tp-link.com/us/products/details/TL-WN725N.html) v2 | 2.4 | I | ? |  RTL8188EUS | 2 | 0 | 2 |
+| [TP-Link TL-WN725N](http://www.tp-link.com/us/products/details/TL-WN725N.html) v2 | 2.4 | I | ? |  RTL8188EUS | 2 | 1 | 2 |
 | [TP-Link TL-WN821N](http://www.tp-link.com/en/products/details/TL-WN821N.html) v5 | 2.4 | I | ? |  [RTL8192EU](http://www.realtek.com/products/productsView.aspx?Langid=1&PNid=21&PFid=48&Level=5&Conn=4&ProdID=369) | 0 | 0 | 0 |
 | [TP-Link TL-WN822N](http://www.tp-link.com/en/products/details/TL-WN822N.html) v4 | 2.4 | E | 2T2R | RTL8192EU | 0 | 0 | 0 |
 
