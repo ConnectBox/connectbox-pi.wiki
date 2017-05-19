@@ -8,7 +8,7 @@ We will consider chipsets that meet the following criteria:
 4. USB form factor
 5. Driver supporting AP (Master mode)
 
-**tldr; there are no realtek chipsets that currently meet these criteria**
+**tldr; chipsets support by the rtl8192cu driver meet these criteria**
 
 # 1. Driver support in the current kernel
 
@@ -85,14 +85,7 @@ AP mode is [unsupported](https://wikidevi.com/wiki/R8712u)
 
 This driver is [due to be replaced](https://wireless.wiki.kernel.org/en/users/Drivers/rtl819x) 
 
-It does not support AP mode.
-
-```
-Mainline 4.11.0-sun8i loads rtl8192cu
-root@nanopineo:~# iwconfig wlxe84e063b3482 mode master 
-Error for wireless request "Set Mode" (8B06) :
-    SET failed on device wlxe84e063b3482 ; Invalid argument.
-```
+It supports AP mode (established by testing)
 
 ## rtl8xxxu
  
