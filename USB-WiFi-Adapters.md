@@ -38,18 +38,18 @@ Since there is a lot of information to summarize in the main table, the followin
 | Adapter | Bands | Ant. | MIMO | Chipset |         |    OS   |          |
 | ------- | ----- | ---- | ---- | ------- | ------- | ------- | -------- | 
 | Mfr. & Model | Ghz | Int/Ext | nTnR |  | A1 | A2 | R1 |
-| [ANEWKODI 600Mbps Wifi](http://anewkodi.com/?product=network-adapter-usb-wi-fi-dongle-adapter-600mbps) | 2.4 + 5 | E | ? | RTL8821AU | 0 | 0 | 0 |
-| [Canakit RPi WiFi](https://www.canakit.com/raspberry-pi-wifi.html) | 2.4 | I | ? |  [RT5370](https://www.mediatek.com/products/broadbandWifi/rt5370) | 1 | 3 | 3 |
-| [Detroit DIY WiFi Dongle](http://detroit-electronics.com/Wifi_Adapter_Dongle_For_Raspberry_Pi/wifi-for-raspberry-pi-antenna) | 2.4 | E | ? |  [RT5370](https://www.mediatek.com/products/broadbandWifi/rt5370) | 1 | 3 | 3 |
-| [D-Link DWA-171](http://www.dlink.com/uk/en/products/dwa-171-wireless-ac-dual-band-usb-adapter) | 2.4 + 5 | I | ? |  [RTL8811AU](http://www.realtek.com/products/productsView.aspx?Langid=1&PNid=21&PFid=57&Level=5&Conn=4&ProdID=400) | 0 | 0 | 0 |
+| [ANEWKODI 600Mbps Wifi](http://anewkodi.com/?product=network-adapter-usb-wi-fi-dongle-adapter-600mbps) | 2.4 + 5 | E | 1T1R | RTL8821AU | 0 | 0 | 0 |
+| [Canakit RPi WiFi](https://www.canakit.com/raspberry-pi-wifi.html) | 2.4 | I | 1T1R |  [RT5370](https://www.mediatek.com/products/broadbandWifi/rt5370) | 1 | 3 | 3 |
+| [Detroit DIY WiFi Dongle](http://detroit-electronics.com/Wifi_Adapter_Dongle_For_Raspberry_Pi/wifi-for-raspberry-pi-antenna) | 2.4 | E | 1T1R |  [RT5370](https://www.mediatek.com/products/broadbandWifi/rt5370) | 1 | 3 | 3 |
+| [D-Link DWA-171](http://www.dlink.com/uk/en/products/dwa-171-wireless-ac-dual-band-usb-adapter) | 2.4 + 5 | I | 1T1R |  [RTL8811AU](http://www.realtek.com/products/productsView.aspx?Langid=1&PNid=21&PFid=57&Level=5&Conn=4&ProdID=400) | 0 | 0 | 0 |
 | [EDUP EP-MS1559](http://www.szedup.com/product-item/300m-wifi-adapter-antenna/) | 2.4 | E | 2T2R |  RTL8192CU | 1 | 3 | 3 |
 | [EDUP EP-DB1301](http://www.szedup.com/product-item/2-4ghz5-8ghz-dual-band-wifi-usb-adapter/) | 2.4 + 5 | I | 2T2R | RT3572 | ? | ? | ? |
-| [Panda Wireless PAU03](http://www.pandawireless.com/pandaUltra.htm) | 2.4 | I | ? |  [RT3070](https://www.mediatek.com/products/broadbandWifi/rt3070) | 1 | 3 | 3 |
-| [Premiertek PT-8811AU](http://www.premiertek.net/products/networking/PT-8811AU.html) | 2.4 + 5 | I | ? |  [RTL8811AU](http://www.realtek.com/products/productsView.aspx?Langid=1&PNid=21&PFid=57&Level=5&Conn=4&ProdID=400) | 0 | 0 | 0 |
-| [Panda Wireless PAU03](http://www.pandawireless.com/pandaUltra.htm) | 2.4 | I | ? |  [RT3070](https://www.mediatek.com/products/broadbandWifi/rt3070) | 1 | 3 | 3 |
+| [Panda Wireless PAU03](http://www.pandawireless.com/pandaUltra.htm) | 2.4 | I | 1T1R |  [RT3070](https://www.mediatek.com/products/broadbandWifi/rt3070) | 1 | 3 | 3 |
+| [Premiertek PT-8811AU](http://www.premiertek.net/products/networking/PT-8811AU.html) | 2.4 + 5 | I | 1T1R |  [RTL8811AU](http://www.realtek.com/products/productsView.aspx?Langid=1&PNid=21&PFid=57&Level=5&Conn=4&ProdID=400) | 0 | 0 | 0 |
+| [Panda Wireless PAU03](http://www.pandawireless.com/pandaUltra.htm) | 2.4 | I | 1T1R |  [RT3070](https://www.mediatek.com/products/broadbandWifi/rt3070) | 1 | 3 | 3 |
 | [Rosewill RNX-N600UB](http://www.rosewill.com/rosewill-rnx-n600ub-dual-band-wireless-usb-n600-wi-fi-adapter.html) | 2.4 + 5 | I | 2T2R |  [RT5572](https://www.mediatek.com/products/broadbandWifi/rt5572) | ? | 3 | ? |
-| [TP-Link TL-WN725N](http://www.tp-link.com/us/products/details/TL-WN725N.html) v2 | 2.4 | I | ? |  RTL8188EUS | 2 | 1 | 2 |
-| [TP-Link TL-WN821N](http://www.tp-link.com/en/products/details/TL-WN821N.html) v5 | 2.4 | I | ? |  [RTL8192EU](http://www.realtek.com/products/productsView.aspx?Langid=1&PNid=21&PFid=48&Level=5&Conn=4&ProdID=369) | 0 | 0 | 0 |
+| [TP-Link TL-WN725N](http://www.tp-link.com/us/products/details/TL-WN725N.html) v2 | 2.4 | I | 1T1R |  RTL8188EUS | 2 | 1 | 2 |
+| [TP-Link TL-WN821N](http://www.tp-link.com/en/products/details/TL-WN821N.html) v5 | 2.4 | I | 2T2R |  [RTL8192EU](http://www.realtek.com/products/productsView.aspx?Langid=1&PNid=21&PFid=48&Level=5&Conn=4&ProdID=369) | 0 | 0 | 0 |
 | [TP-Link TL-WN822N](http://www.tp-link.com/en/products/details/TL-WN822N.html) v4 | 2.4 | E | 2T2R | RTL8192EU | 0 | 0 | 0 |
 
 ## MIMO notes:
