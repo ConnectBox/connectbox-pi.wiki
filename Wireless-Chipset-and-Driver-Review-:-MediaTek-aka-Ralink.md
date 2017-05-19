@@ -1,4 +1,4 @@
-This page details the selection process for Realtek USB Wifi devices for the ConnectBox.
+This page details the selection process for Mediatek USB Wifi devices for the ConnectBox.
 
 We will consider chipsets that meet the following criteria:
 
