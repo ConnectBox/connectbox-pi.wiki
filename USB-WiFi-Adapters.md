@@ -74,3 +74,11 @@ https://wikidevi.com/wiki/Category:Linux_driver/802dot11
 
 Related, a slightly out-of-date table on the same site:
 https://wikidevi.com/wiki/Wireless_adapters/Chipset_table
+
+RTL8192CU chip has numerous drivers available. In particular:
+* rtl8xxxu (newest, but no AP support yet)
+* rtlwifi/rtl8192cu (in upstream, but poor performance)
+* 8192cu (many variations - Realtek sourced drivers)
+
+
+
