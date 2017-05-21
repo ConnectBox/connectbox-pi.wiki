@@ -78,7 +78,14 @@ https://wikidevi.com/wiki/Wireless_adapters/Chipset_table
 RTL8192CU chip has numerous drivers available. In particular:
 * rtl8xxxu (newest, but no AP support yet)
 * rtlwifi/rtl8192cu (in upstream, but poor performance)
-* 8192cu (many variations - Realtek sourced drivers)
+* 8192cu (many variations of Realtek sourced drivers; usually need modified hostapd)
+
+Raspbian maintains an out-of-stream 8192cu in their drivers that seems to work well.
+
+On Armbian we have had success with the following configuration:
+https://github.com/osmc/rtl8192cu-osmc (some changes needed)
+https://github.com/pritambaral/hostapd-rtl871xdrv
+... plus the "noscan" patch from openwrt or elsewhere.
 
 
 
