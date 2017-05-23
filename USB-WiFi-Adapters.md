@@ -42,7 +42,7 @@ Since there is a lot of information to summarize in the main table, the followin
 | [Canakit RPi WiFi](https://www.canakit.com/raspberry-pi-wifi.html) | 2.4 | I | 1T1R |  [RT5370](https://www.mediatek.com/products/broadbandWifi/rt5370) | 3 | 3 | 3 |
 | [Detroit DIY WiFi Dongle](http://detroit-electronics.com/Wifi_Adapter_Dongle_For_Raspberry_Pi/wifi-for-raspberry-pi-antenna) | 2.4 | E | 1T1R |  [RT5370](https://www.mediatek.com/products/broadbandWifi/rt5370) | 3 | 3 | 3 |
 | [D-Link DWA-171](http://www.dlink.com/uk/en/products/dwa-171-wireless-ac-dual-band-usb-adapter) | 2.4 + 5 | I | 1T1R |  [RTL8811AU](http://www.realtek.com/products/productsView.aspx?Langid=1&PNid=21&PFid=57&Level=5&Conn=4&ProdID=400) | 0 | 0 | 0 |
-| [EDUP EP-MS1559](http://www.szedup.com/product-item/300m-wifi-adapter-antenna/) | 2.4 | E | 2T2R |  RTL8192CU | 3 | 3 | 3 |
+| [EDUP EP-MS1559](http://www.szedup.com/product-item/300m-wifi-adapter-antenna/) | 2.4 | E | 2T2R |  [RTL8192CU](http://www.realtek.com.tw/products/productsView.aspx?Langid=1&PFid=48&Level=5&Conn=4&ProdID=277) | 3 | 3 | 3 |
 | [EDUP EP-DB1301](http://www.szedup.com/product-item/2-4ghz5-8ghz-dual-band-wifi-usb-adapter/) | 2.4 + 5 | I | 2T2R | [RT3572](https://www.mediatek.com/products/broadbandWifi/rt3572) | ? | ? | ? |
 | [Panda Wireless PAU03](http://www.pandawireless.com/pandaUltra.htm) | 2.4 | I | 1T1R |  [RT3070](https://www.mediatek.com/products/broadbandWifi/rt3070) | 3 | 3 | 3 |
 | [Panda Wireless PAU06](http://www.pandawireless.com/panda300mbpsant.htm) | 2.4 | I | 2T2R |  [RT5372](https://www.mediatek.com/products/broadbandWifi/rt5372) | ? | ? | ? |
