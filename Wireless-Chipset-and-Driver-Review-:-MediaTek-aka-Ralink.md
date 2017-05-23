@@ -50,7 +50,7 @@ RT3370 bgn 1x1:1. Exclude
 RT3572 abgn 2x2:2. **Candidate**  
 RT3573 abgn 3x3:3. **Candidate**  
 RT5370 bgn 1x1:1. Exclude  
-RT5372 bgn 2x2:2. **Candidate**  (if RT2800USB_RT53XX supports it)
+RT5372 bgn 2x2:2. **Candidate**  (if RT2800USB_RT53XX supports it)  
 RT5572 abgn 2x2:2. **Candidate**  
 
 ## AP  support
