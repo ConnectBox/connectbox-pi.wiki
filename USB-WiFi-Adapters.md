@@ -88,3 +88,7 @@ https://github.com/osmc/rtl8192cu-osmc (some changes needed)
 https://github.com/pritambaral/hostapd-rtl871xdrv
 ... plus the "noscan" patch from openwrt or elsewhere.
 
+## Interface names
+
+Until we update to using NetworkManager for wifi AP control, it's much easier to use the old `wlan0` style names. To get these back: `ln -s /dev/null /etc/udev/rules.d/80-net-setup-link.rules && reboot`
+
