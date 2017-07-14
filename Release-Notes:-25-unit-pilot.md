@@ -1,4 +1,4 @@
-Thanks
+Thanks for participating
 
 # Aims of this Pilot
 
