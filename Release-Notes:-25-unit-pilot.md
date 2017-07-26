@@ -11,7 +11,7 @@ For this test, we have combined the following hardware items:
 
 * FriendlyARM NanoPi NEO (256M RAM Model) ([Vendor page](http://www.friendlyarm.com/index.php?route=product/product&product_id=132))
 * External USB WiFi Adapter (Ralink RT5372 Chipset) with high-gain antenna ([Vendor page](https://www.alibaba.com/product-detail/Ralink-RT5372-Chipset-USB-Wireless-Adapter_60377343002.html))
-* Custom built daughterboard for the NanoPi NEO (named the `NEO USB HAT`) for adding an additional USB port and a voltage stabalizer for powering the board through the GPIO pins instead of the through the standard microUSB port.
+* Custom built daughterboard for the NanoPi NEO (named the `NEO USB HAT`) for adding an additional USB port and a voltage stabalizer for powering the board through the GPIO pins instead of the through the standard microUSB port. [NEO USB HAT GitHub Page](https://github.com/ConnectBox/neo-usb-hat)
 
 # Software Components
 
