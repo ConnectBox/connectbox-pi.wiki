@@ -77,7 +77,7 @@ tbc
 
 # Reporting Issues
 
-tbc
+Submit your bug reports, feedback, and suggestions to: http://feedback.connectbox.technology/
 
 # Feature Requests
 
