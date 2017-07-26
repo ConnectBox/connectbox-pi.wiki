@@ -75,10 +75,6 @@ Reference https://github.com/ConnectBox/connectbox-pi/blob/master/docs/administr
 
 tbc
 
-# Reporting Issues
+# Reporting Bugs & Submitting / Suggestions
 
 Submit your bug reports, feedback, and suggestions to: http://feedback.connectbox.technology/
-
-# Feature Requests
-
-tbc
