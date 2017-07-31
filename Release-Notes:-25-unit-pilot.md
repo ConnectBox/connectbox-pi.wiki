@@ -57,7 +57,7 @@ In static-site mode, the ConnectBox serves a website using it's nginx web server
 
 Media content can be accessed by the device in two ways. 
 
-1. **External USB storage**: Using an external USB stick connected to the NEO USB HAT, place your files at the root level of the stick.  If you are using the Icon-Only web interface, you can create subfolders under the root directory and they will be shown in the interface.  Example:
+1. **External USB storage**: When using external USB storage (connected to the NEO USB HAT), place your files at the root level of the storage. If you are using the Icon-Only web interface, you can create subfolders under the root directory and they will be shown in the interface. If you are running in static-site mode, place your `index.html` file in the root directory of the USB storage. Example:
 
 ```
 USB1:
@@ -73,19 +73,35 @@ USB1:
 …
 ```
 
-2. *Internal MicroSD*: Connect to the device and place the content under the `/media/usb0` directory.
+or
+
+```
+USB1:
+|
++ favicon.ico
++ index.html
++-assets
+| +-header.png
+| +-logo.png
+| +-large_funny_cat_sitting_in_tiny_box.jpg
++-css
+| +-site.css
++-js
+| +-jquery.js
+…
+```
+
+2. *Internal MicroSD*: Place the content under the `/media/usb0` directory, using an equivalent structure to the external storage described above e.g. in static-site mode, put your `index.html` at `/media/usb0/index.html`
 
 # Administration
-
-
 
 tbc.
 Reference https://github.com/ConnectBox/connectbox-pi/blob/master/docs/administration.md
 
-
 # Known Issues
 
 tbc
+android captive portal
 
 # Reporting Bugs & Submitting / Suggestions
 
