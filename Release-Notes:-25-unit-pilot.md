@@ -33,7 +33,27 @@ https://connectbox.technology/ConnectBoxImages/
 
 If you are on Windows, you can also download from that link the program `Etcher` which will burn a `*.img` file to a microSD card. _Warning: all data on the target microSD card will be erased!_  Use the program [7Zip](http://www.7-zip.org/) to uncompress the `*.tar.gz` file into it's `*.img` file.
 
-# Putting Content on the Connectbox
+# Interface Modes
+
+The ConnectBox can be configured to serve media using an Icon-only interface or to serve a static web-site. Both modes are available, and the administrator can switch modes at any time.
+
+## Icon-only
+
+The icon-only interface is a _Finder_/_Explorer_ file browser ((demo)[https://demo.connectbox.org]) supporting UTF-8 directory and file names. The presentation of files and directories within the interface can be changed. See: (Administering content)[ https://github.com/ConnectBox/connectbox-pi/blob/master/docs/administration.md#content]. Presentation and playback of files is performed using built-in browser capabilities e.g. browser audio and video controls and PDF plugins.
+
+## Static-site
+
+In static-site mode, the ConnectBox serves a website using it's nginx web server. The nginx configuration is quite minimal - no dynamic server-side capability (php, cgi etc) is active. As this is a standard nginx v1.10 instance, it is possible to change the nginx configuration by directly editing the nginx configuration under `/etc/nginx`
+
+## Switching between Icon-only and Static-site mode
+
+1. Login to the ConnectBox over ssh.
+2. Become root.
+3. To activate icon-only mode, run: `ln -sf /etc/nginx/sites-available/connectbox_icon-only.conf /etc/nginx/sites-enabled/connectbox_interface.conf`
+3. To activate static-site mode, run: `ln -sf /etc/nginx/sites-available/connectbox_static-site.conf /etc/nginx/sites-enabled/connectbox_interface.conf` 
+4. Reload nginx: `systemctl reload nginx`
+
+# Putting Content on the ConnectBox
 
 Media content can be accessed by the device in two ways. 
 
@@ -54,14 +74,6 @@ USB1:
 ```
 
 2. *Internal MicroSD*: Connect to the device and place the content under the `/media/usb0` directory.
-
-
-# Interface Modes
-
-* Icon-only
-* Static-site
-
-Switching between the two
 
 # Administration
 
