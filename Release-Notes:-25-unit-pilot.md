@@ -39,7 +39,7 @@ The ConnectBox can be configured to serve media using an Icon-only interface or 
 
 ## Icon-only
 
-The icon-only interface is a _Finder_/_Explorer_ file browser ([demo](https://demo.connectbox.org)) supporting UTF-8 directory and file names. The presentation of files and directories within the interface can be changed. See: (Administering content)[ https://github.com/ConnectBox/connectbox-pi/blob/master/docs/administration.md#content]. Presentation and playback of files is performed using built-in browser capabilities e.g. browser audio and video controls and PDF plugins.
+The icon-only interface is a _Finder_/_Explorer_ file browser ([demo](https://demo.connectbox.org)) supporting UTF-8 directory and file names. The presentation of files and directories within the interface can be changed. See: [Administering content](https://github.com/ConnectBox/connectbox-pi/blob/master/docs/administration.md#content). Presentation and playback of files is performed using built-in browser capabilities e.g. browser audio and video controls and PDF plugins.
 
 ## Static-site
 
