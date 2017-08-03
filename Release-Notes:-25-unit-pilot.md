@@ -20,6 +20,29 @@ The ConnectBox runs Armbian Linux, a distribution based on the Ubuntu Xenial Lon
 * The “mainline” kernel is a current (4.11) linux kernel, has battery life and performance improvements but has not been as heavily tested.
 * The “legacy” kernel is an older (3.4) linux kernel, which is more stable but has older drivers and lacks some of the recent kernel improvements.
 
+# Device Security
+
+The images for this pilot are *not locked down*. The device ships with the following Unix user accounts:
+
+```
+Username: root
+Password: box
+```
+
+```
+Username: box
+Password: box
+```
+
+The should be changed if the device is being placed in a public area.
+
+The Operating System was fully patched when images were created (14-18th July 17). Consider further updates (apply with standard Ubuntu tools) depending on your situation.
+
+The intended listening services on this device are:
+
+* ssh (ethernet and wifi interfaces)
+* http (ethernet and wifi interfaces)
+
 # Getting a ConnectBox Image
 
 This project has created several microSD card images which provide the operating system and software. These images are designed for use with the Ralink RT5372 WiFi Chipset. The various images are:
