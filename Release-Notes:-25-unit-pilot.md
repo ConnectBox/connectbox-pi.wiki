@@ -95,8 +95,14 @@ USB1:
 
 # Administration
 
-tbc.
-Reference https://github.com/ConnectBox/connectbox-pi/blob/master/docs/administration.md
+The ConnectBox has a separate administration interface. Once you have joined the wifi network, it can be accessed as http://<connectbox-hostname>/admin/
+
+```
+Username: admin
+Password: connectbox
+```
+
+The admin interface can be used to change the WiFi SSID and channel, the system hostname and perform operations like system restart and ejection of external USB storage. [Reference Documentation]( https://github.com/ConnectBox/connectbox-pi/blob/master/docs/administration.md) is available.
 
 # Known Issues
 
