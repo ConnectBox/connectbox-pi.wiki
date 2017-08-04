@@ -2,8 +2,9 @@ Thank you for participating in the first pilot of the next generation ConnectBox
 
 # Aims of this Pilot
 
-Functionally, the ConnectBox aims to be a reasonable replacement for the TP-Link 3040/LibraryBox project.
-The primary focus of this pilot is to determine the suitability of the hardware, software and operating system to this end.  This project brings together various off-the-shelf components as well as custom parts that form the ConnectBox product.
+The ConnectBox aims to be a an improvement to the LibraryBox project running on the TP-Link 3040. The project has been driven primarily by the loss of the TP-Link hardware as a platform in response to changes in government regulations of wireless devices, and secondarily by the desire for a lower cost and more flexible platform.
+
+The primary focus of this pilot is to determine the suitability of the hardware, software and operating system to this end.  This project brings together both off-the-shelf and custom components to form the ConnectBox product.
 
 # Hardware Components
 
@@ -34,7 +35,7 @@ Username: box
 Password: box
 ```
 
-The should be changed if the device is being placed in a public area.
+These credentials should be changed if the device is being operated in a public area.
 
 The Operating System was fully patched when images were created (14-18th July 17). Consider further updates (apply with standard Ubuntu tools) depending on your situation.
 
