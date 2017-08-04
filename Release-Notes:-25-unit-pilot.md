@@ -119,7 +119,7 @@ USB1:
 
 # Administration
 
-The ConnectBox has a separate administration interface. Once you have joined the wifi network, it can be accessed as http://<connectbox-hostname>/admin/
+The ConnectBox has a separate administration interface. Once you have joined the wifi network, it can be accessed as http://&lt;connectbox-hostname&gt;/admin/
 
 ```
 Username: admin
