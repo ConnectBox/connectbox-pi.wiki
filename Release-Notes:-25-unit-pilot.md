@@ -1,5 +1,7 @@
 Thank you for participating in the first pilot of the next generation ConnectBox platform.
 
+For an up-to-date changelog and list of open issues, see [Changelog: 25 unit pilot](https://github.com/ConnectBox/connectbox-pi/wiki/Changelog:-25-unit-pilot)
+
 # Aims of this Pilot
 
 The ConnectBox aims to be a an improvement to the LibraryBox project running on the TP-Link 3040. The project has been driven primarily by the loss of the TP-Link hardware as a platform in response to changes in government regulations of wireless devices, and secondarily by the desire for a lower cost and more flexible platform.
@@ -130,11 +132,7 @@ The admin interface can be used to change the WiFi SSID and channel, the system 
 
 # Known Issues
 
-* Toggling Icon-Only and Static-site requires shell access [Issue #127](https://github.com/ConnectBox/connectbox-pi/issues/127)
-* Ethernet MAC address changes on each reboot (Mainline only): [Issue #124](https://github.com/ConnectBox/connectbox-pi/issues/124)
-* Standard Operating System folders on USB storage are not hidden in Icon-only interface: [Issue #118](https://github.com/ConnectBox/connectbox-pi/issues/118)
-* Android devices are not presented with a Captive Portal screen to guide them to content [Issue #89](https://github.com/ConnectBox/connectbox-pi/issues/89)
-* Setting WiFi TX Power is disabled in the Admin interface [Issue #40](https://github.com/ConnectBox/connectbox-pi/issues/40)
+see [Changelog: 25 unit pilot](https://github.com/ConnectBox/connectbox-pi/wiki/Changelog:-25-unit-pilot)
 
 # Reporting Bugs & Submitting / Suggestions
 
