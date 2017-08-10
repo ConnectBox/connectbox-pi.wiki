@@ -12,6 +12,9 @@ Initial release
 
 # 20170809
 
+This is a mainline-only release.
+Separate static-site and icon-only images are now unnecessary as the mode can be toggled via the admin interface. The image defaults to icon-only.
+
 ## Resolved
 
 * Wifi was not operating in 802.11n mode.
