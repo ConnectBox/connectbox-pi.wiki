@@ -1,7 +1,8 @@
 # 20170815
 
-This is a mainline-only release.
-Separate static-site and icon-only images are now unnecessary as the mode can be toggled via the admin interface. The image defaults to icon-only.
+This is a mainline-only release. Separate static-site and icon-only images are now unnecessary as the mode can be toggled via the admin interface. The image defaults to icon-only.
+
+This release includes the re-written icon-only interface.
 
 ## Resolved
 
