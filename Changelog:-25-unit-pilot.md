@@ -15,7 +15,7 @@
 
 ## Known Issues
 
-* Ethernet MAC address changes on each reboot (Mainline only): [Issue #124](https://github.com/ConnectBox/connectbox-pi/issues/124)
+* Ethernet MAC address changes on each reboot: [Issue #124](https://github.com/ConnectBox/connectbox-pi/issues/124)
 * Updating Wifi Channel or SSID via admin interface while on Wifi reports an error (though update is successful) [Issue #156](https://github.com/ConnectBox/connectbox-pi/issues/156)
 * Android devices are not presented with a Captive Portal screen to guide them to content [Issue #89](https://github.com/ConnectBox/connectbox-pi/issues/89)
 * Setting WiFi TX Power is disabled in the Admin interface [Issue #40](https://github.com/ConnectBox/connectbox-pi/issues/40)
