@@ -117,3 +117,11 @@ see [Changelog: 25 unit pilot](https://github.com/ConnectBox/connectbox-pi/wiki/
 # Reporting Bugs & Submitting / Suggestions
 
 Submit your bug reports, feedback, and suggestions to: http://feedback.connectbox.technology/
+
+# Updating to the Latest Version
+
+Our team is constantly making improvements to the software.  To get the very latest version, you will need to flash your microSD card to the newest version of our OS.  Go to this webpage: [ConnectBoxImages](https://connectbox.technology/ConnectBoxImages/) and download the latest version of the images.  Currently, the most current version is "NEO_mainline_170820.img.7z 338.70MB 2017-08-20 08:35:36".  Download that file and then use the program 7Zip to extract out the "NEO_mainline_170820.img" file.  Note: that the images are all dated using the following date format (NEO_mainline_yymmdd.img).  It is recommended that you verify the SHA1 checksum with the one listed on the webpage to ensure that the file isn't corrupt.
+
+Also on that same webpage is the Windows program Etcher.  Download that program and run it. From Etcher, use the "Select Image" button to load in the image file that you just uncompressed and then insert your microSD card into your computer to write to it.  The "Select Drive" button may be needed if you have multiple USB drives hooked up.  Once the image file and the correct microSD drive are selected, click on the "Flash!" button which will start the image writing process.  After Etcher writes and verifies the image to the microSD card, you can remove it and insert it back into the ConnectBox device and then power it up.  You will now be using the most current version of the ConnectBox software.
+
+Some notes about microSD cards - be sure that you use a high quality card from a known manufacturer.  Also be sure that the card is at least a Class 10 card.
