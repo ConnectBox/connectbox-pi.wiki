@@ -110,6 +110,10 @@ Password: connectbox
 
 The admin interface can be used to change the WiFi SSID and channel, the system hostname and perform operations like system restart and ejection of external USB storage. [Reference Documentation]( https://github.com/ConnectBox/connectbox-pi/blob/master/docs/administration.md) is available.
 
+# A Word about the Stats
+
+The ConnectBox software comes with a service that periodically parses through the log files and collects information on what files the users are downloading.  This information is collected each hour and displayed on the lower half of the home page.  The raw stat files in JSON format can be obtained from the Admin menu.  If stats are not displayed, please remember that they are collected on a hourly basis.  You can either wait for the hourly service to run or you can SSH into the unit and trigger the script yourself.  From the bash prompt, run `/usr/sbin/logrotate /etc/logrotate.hourly.conf` which will trigger the latest stats to be collected.
+
 # Known Issues
 
 see [Changelog: 25 unit pilot](https://github.com/ConnectBox/connectbox-pi/wiki/Changelog:-25-unit-pilot)
