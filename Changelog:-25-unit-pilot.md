@@ -1,3 +1,23 @@
+# 20170827
+
+## Changes
+
+* Fixed: Admin Interface - Unable to use input boxes on small screen ([Issue #158](https://github.com/ConnectBox/connectbox-pi/issues/158))
+* Fixed: Admin interface - error dialog button off screen ([Issue #157](https://github.com/ConnectBox/connectbox-pi/issues/157))
+* Fixed: Setting Wifi channel, Hostname or SSID through admin interface while on wifi reports an error ([Issue #156](https://github.com/ConnectBox/connectbox-pi/issues/156))
+* Allocate DHCP addresses with a 24h lease instead of 2min and from a /16 address space instead of a /24 ([PR #164](https://github.com/ConnectBox/connectbox-pi/pull/164))
+
+## Newly Found
+
+* Image does not expose all available space on the microsd card [Issue #163](https://github.com/ConnectBox/connectbox-pi/issues/163)
+* Admin interface allows invalid channel to be set (disables the AP) [Issue #165](https://github.com/ConnectBox/connectbox-pi/issues/165)
+
+## Known Issues
+
+* Ethernet MAC address changes on each reboot: [Issue #124](https://github.com/ConnectBox/connectbox-pi/issues/124)
+* Android devices are not presented with a Captive Portal screen to guide them to content [Issue #89](https://github.com/ConnectBox/connectbox-pi/issues/89)
+* Setting WiFi TX Power is disabled in the Admin interface [Issue #40](https://github.com/ConnectBox/connectbox-pi/issues/40)
+
 # 20170820
 
 ## Changes
@@ -11,7 +31,7 @@
 
 * Admin Interface - Unable to use input boxes on small screen [Issue #158](https://github.com/ConnectBox/connectbox-pi/issues/158) _(workaround: close the menu after th making a selection by using the hamburger icon)_
 * Admin interface - error dialog button off screen [Issue #157](https://github.com/ConnectBox/connectbox-pi/issues/157)
-* Setting Wifi channel, Hostname or SSID through admin interface while on wifi reports an error [Issue #156]((https://github.com/ConnectBox/connectbox-pi/issues/156)
+* Setting Wifi channel, Hostname or SSID through admin interface while on wifi reports an error [Issue #156](https://github.com/ConnectBox/connectbox-pi/issues/156)
 
 ## Known Issues
 
