@@ -45,7 +45,7 @@ This project has created a microSD card image which provides the operating syste
 You can burn your own image by downloading from here:
 https://connectbox.technology/ConnectBoxImages/
 
-If you are on Windows, you can also download from that link the program `Etcher` which will burn a `*.img` file to a microSD card. _Warning: all data on the target microSD card will be erased!_  Use the program [7Zip](http://www.7-zip.org/) to uncompress the `*.tar.gz` file into it's `*.img` file.
+We recommend you use [Etcher](https://etcher.io/) to burn the `*.img` file to a microSD card. _Warning: all data on the target microSD card will be erased!_  Use the program [7Zip](http://www.7-zip.org/) to uncompress the `*.img.7z` file into it's `*.img` file.
 
 # Interface Modes
 
