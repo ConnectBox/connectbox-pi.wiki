@@ -1,3 +1,21 @@
+# 20170901
+
+## Changes
+
+* Fixed: Ethernet MAC address changes on each reboot: [Issue #124](https://github.com/ConnectBox/connectbox-pi/issues/124)
+* Fixed: Image does not expose all available space on the microsd card [Issue #163](https://github.com/ConnectBox/connectbox-pi/issues/163)
+* Attempt to set the WiFi Regulatory domain automatically based on the regulatory domain of surrounding devices [PR #166](https://github.com/ConnectBox/connectbox-pi/pull/166) 
+
+## Newly Found
+
+* None
+
+## Known Issues
+
+* Android devices are not presented with a Captive Portal screen to guide them to content [Issue #89](https://github.com/ConnectBox/connectbox-pi/issues/89)
+* Setting WiFi TX Power is disabled in the Admin interface [Issue #40](https://github.com/ConnectBox/connectbox-pi/issues/40)
+* Admin interface allows invalid channel to be set (disables the AP) [Issue #165](https://github.com/ConnectBox/connectbox-pi/issues/165)
+
 # 20170827
 
 ## Changes
