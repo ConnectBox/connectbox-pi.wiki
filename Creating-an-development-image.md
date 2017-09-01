@@ -16,4 +16,5 @@
 17. and run `sudo shrink-image.sh /dev/sda /tmp/NEO_mainline_$(date +'%y%m%d').img`  ([shrink-image.sh source](https://github.com/ConnectBox/connectbox-tools/blob/master/deployment/shrink-image.sh))
 18. `shasum NEO_mainline-<datestr>.img > NEO_mainline-<datestr>.img.SHA1`
 19. `7z a NEO_mainline-<datestr>.img.7z NEO_mainline-<datestr>.img`
-20. Upload and update the [Changelog](https://github.com/ConnectBox/connectbox-pi/wiki/Changelog%3A-25-unit-pilot)
+20. Update the [Changelog](https://github.com/ConnectBox/connectbox-pi/wiki/Changelog%3A-25-unit-pilot)
+21. Upload the image.
