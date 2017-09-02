@@ -8,7 +8,7 @@
 
 ## Newly Found
 
-* None
+* Channel 11-14 unavailable regardless of regulatory domain [Issue #168](https://github.com/ConnectBox/connectbox-pi/issues/168)
 
 ## Known Issues
 
