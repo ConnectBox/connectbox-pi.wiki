@@ -6,8 +6,6 @@
 6. Put your ssh public key on the device so you don’t need to run ansible with `—-ask-pass`
 7. Add a line in the ansible inventory for the device's IP address
 8. run `ansible-playbook -i inventory site.yml -e developer_mode=True -e deploy_sample_content=False --skip-tags=full-build-only --limit=<deviceip>`  (the full-build-only tag is only necessary until #149 is fixed)
-9. Reboot per instructions on screen from ansible playbook
-11. run `ansible-playbook -i inventory site.yml -e developer_mode=True -e deploy_sample_content=False --skip-tags=full-build-only --limit=<newdeviceip>`  (the full-build-only tag is only necessary until #149 is fixed)
 12. On the device: Reset the regulatory domain in hostapd.conf by running: `sed -i 's/^country_code=.*/country_code=00/' /etc/hostapd/hostapd.conf`
 13. Once the final ansible-playbook run and the reset of the regulatory domain has been done, it is important to avoid rebooting the device or restarting the wlan0 interface. If this were done the resizing of the root filesystem would not happen for users of the image, and their regulatory domain may be set incorrectly. 
 14. On the device: `shutdown -h now` then power down.
