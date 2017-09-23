@@ -7,7 +7,7 @@ We often need to have conditional logic inside the ansible playbooks depending o
 | ansible_architecture        | armv7l         | armv6l              | armv7l         | x86_64     | x86_64     | aarch64 |
 | ansible_bios_version        | NA             | NA                  | NA             | VirtualBox | 4.2.amazon | NA      |
 | ansible_processor_cores     | 1              | 1                   | 1              | (depends)  | (depends)  | 1       |
-| ansible_processor_count     | 4              | 1                   | 0              | (depends)  | (depends)  | 1       |
+| ansible_processor_count     | 4              | 1                   | 4              | (depends)  | (depends)  | 1       |
 | ansible_virtualization_type | NA             | NA                  | NA             | VirtualBox | xen        | NA      |
 
 # Processor Specifics
