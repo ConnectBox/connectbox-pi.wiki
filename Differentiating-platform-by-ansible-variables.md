@@ -25,25 +25,14 @@ ansible_processor has an inconsistent length but ansible_processor[0] is:
 
 | Ansible Variable             | Jessie | Xenial | Raspbian Jessie | Raspbian Stretch | Armbian Jessie | Armbian Xenial |
 | ---------------------------- | ------ | ------ | --------------- | ---------------- | -------------- | -------------- |
-| ansible_os_family            | Debian | Debian | Debian          | x                | Debian         | Debian         |
-| ansible_distribution         | Debian | Ubuntu | Debian          | x                | Debian         | Ubuntu         |
-| ansible_lsb["id"]            | Debian | Ubuntu | Raspbian        | x                | Debian         | Ubuntu         |
-| connectbox_os                | debian | ubuntu | raspbian        | x                | armbian        | armbian        |
-| ansible_lsb["codename"]      | jessie | xenial | jessie          | x                | jessie         | xenial         |
+| ansible_os_family            | Debian | Debian | Debian          | Debian           | Debian         | Debian         |
+| ansible_distribution         | Debian | Ubuntu | Debian          | Debian           | Debian         | Ubuntu         |
+| ansible_lsb["id"]            | Debian | Ubuntu | Raspbian        | Raspbian         | Debian         | Ubuntu         |
+| connectbox_os                | debian | ubuntu | raspbian        | ???              | armbian        | armbian        |
+| ansible_lsb["codename"]      | jessie | xenial | jessie          | stretch          | jessie         | xenial         |
 | ansible_lsb["major_release"] | 8      | 16     | 8               | 9                | 8              | 16             |
-| ansible_lsb["release"]       | 8.7    | 16.04  | 8.0             | 9.0              | 8.7            | 16.04          |
+| ansible_lsb["release"]       | 8.7    | 16.04  | 8.0             | 9.              | 8.7            | 16.04          |
 
 The release version of Jessie increments based on periodic releases. Xenial does not.
 
 Differentiating an Armbian installation from the corresponding Ubuntu or Jessie release is currently done by checking for the presence of /etc/armbian.txt or /etc/armbian-release
-
-# Kernel Versions
-
-The versions are likely to change, but it's possible the format is still helpful
-
-* Armbian Jessie Legacy Pine64: 3.10.104-pine64
-* Armbian Xenial Legacy Orange Pi Zero: 3.4.113-sun8i
-* Raspbian Raspberry Pi 3: 4.4.21-v7+
-* Raspbian Raspberry Pi Zero W: 4.4.50+
-* Xenial: 4.4.0-57-generic
-* Jessie: 3.16.0-4-amd64
