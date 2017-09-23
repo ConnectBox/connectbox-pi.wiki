@@ -1,4 +1,4 @@
-h1. Neo
+# Neo
 
 1. Get the most recent ConnectBox Armbian base image from [the ConnectBox Site](https://connectbox.technology/ConnectBoxImages/?dir=ArmbianBaseImages) and burn to microSD
 2. Boot the NEO with the new microSD
@@ -16,7 +16,7 @@ h1. Neo
 20. Upload the image.
 21. Update the CHANGELOG.md file to show there is a new release.
 
-h1. RPi3
+# RPi3
 
 1. Get a jessie raspbian-lite image that allows ssh and burn to microSD
 2. Boot the rpi3 with the new microsd
