@@ -1,3 +1,12 @@
+# Overall
+
+1. Update the CHANGELOG.md file to show there is a new release.
+1. Tag ConnectBox/pi repo with “vYYYYMMDD” (other repos too?)
+1. Generate NEO and RPi images
+1. Create a Github “release” based on the tag above
+1. Upload the images as artefacts of the release
+1. Broadcast availability
+
 # Neo
 
 1. Get the most recent ConnectBox Armbian base image from [the ConnectBox Site](https://connectbox.technology/ConnectBoxImages/?dir=ArmbianBaseImages) and burn to microSD
@@ -13,8 +22,6 @@
 17. and run `sudo shrink-image.sh /dev/sda /tmp/NEO_mainline_$(date +'%y%m%d').img`  ([shrink-image.sh source](https://github.com/ConnectBox/connectbox-tools/blob/master/deployment/shrink-image.sh))
 18. `shasum NEO_mainline-<datestr>.img > NEO_mainline-<datestr>.img.SHA1`
 19. `7z a NEO_mainline-<datestr>.img.7z NEO_mainline-<datestr>.img`
-20. Upload the image.
-21. Update the CHANGELOG.md file to show there is a new release.
 
 # RPi3
 
@@ -28,5 +35,3 @@
 17. and run `sudo shrink-image.sh /dev/sda /tmp/rpi3_$(date +'%y%m%d').img`  ([shrink-image.sh source](https://github.com/ConnectBox/connectbox-tools/blob/master/deployment/shrink-image.sh))
 18. `shasum rpi3-<datestr>.img > rpi3-<datestr>.img.SHA1`
 19. `7z a rpi3-<datestr>.img.7z rpi3-<datestr>.img`
-20. Upload the image.
-21. Update the CHANGELOG.md file to show there is a new release.
