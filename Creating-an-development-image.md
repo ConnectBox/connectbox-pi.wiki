@@ -19,9 +19,9 @@
 8. run `ansible-playbook -i inventory site.yml -e developer_mode=True -e deploy_sample_content=False --skip-tags=full-build-only -e do_image_preparation=True --limit=<deviceip>`  (the full-build-only tag is only necessary until #149 is fixed). The device will shutdown at the end of the ansible run
 15. Transfer the microsd to a linux box
 16. unmount the microsd drive (probably `sudo umount /dev/sda1`)
-17. and run `sudo shrink-image.sh /dev/sda /tmp/NEO_mainline_$(date +'%y%m%d').img`  ([shrink-image.sh source](https://github.com/ConnectBox/connectbox-tools/blob/master/deployment/shrink-image.sh))
-18. `shasum NEO_mainline-<datestr>.img > NEO_mainline-<datestr>.img.SHA1`
-19. `7z a NEO_mainline-<datestr>.img.7z NEO_mainline-<datestr>.img`
+17. and run `sudo shrink-image.sh /dev/sda /tmp/nanopi-neo_developer_$(date +'%y%m%d').img`  ([shrink-image.sh source](https://github.com/ConnectBox/connectbox-tools/blob/master/deployment/shrink-image.sh))
+18. `shasum nanopi-neo_developer-<datestr>.img > nanopi-neo_developer-<datestr>.img.SHA1`
+19. `7z a nanopi-neo_developer-<datestr>.img.7z nanopi-neo_developer-<datestr>.img`
 
 # RPi3
 
@@ -32,6 +32,6 @@
 7. Add a line in the ansible inventory for the device's IP address
 8. run `ansible-playbook -i inventory site.yml -e developer_mode=True -e deploy_sample_content=False -e do_image_preparation=True --limit=<deviceip>`  The device will shutdown at the end of the ansible run
 15. Transfer the microsd to a linux box
-17. and run `sudo shrink-image.sh /dev/sda /tmp/rpi3_$(date +'%y%m%d').img`  ([shrink-image.sh source](https://github.com/ConnectBox/connectbox-tools/blob/master/deployment/shrink-image.sh))
-18. `shasum rpi3-<datestr>.img > rpi3-<datestr>.img.SHA1`
-19. `7z a rpi3-<datestr>.img.7z rpi3-<datestr>.img`
+17. and run `sudo shrink-image.sh /dev/sda /tmp/raspberry-pi_developer-$(date +'%y%m%d').img`  ([shrink-image.sh source](https://github.com/ConnectBox/connectbox-tools/blob/master/deployment/shrink-image.sh))
+18. `shasum raspberry-pi_developer-<datestr>.img > raspberry-pi_developer-<datestr>.img.SHA1`
+19. `7z a raspberry-pi_developer-<datestr>.img.7z raspberry-pi_developer-<datestr>.img`
