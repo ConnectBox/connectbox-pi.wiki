@@ -21,7 +21,7 @@
 16. unmount the microsd drive (probably `sudo umount /dev/sda1`)
 17. and run `sudo shrink-image.sh /dev/sda /tmp/nanopi-neo_developer_$(date +'%y%m%d').img`  ([shrink-image.sh source](https://github.com/ConnectBox/connectbox-tools/blob/master/deployment/shrink-image.sh))
 18. `shasum nanopi-neo_developer-<datestr>.img > nanopi-neo_developer-<datestr>.img.SHA1`
-19. `7z a nanopi-neo_developer-<datestr>.img.7z nanopi-neo_developer-<datestr>.img`
+19. `7z a -t7z -m0=lzma -mx=9 -mfb=64 -md=32m -ms=on nanopi-neo_developer-<datestr>.img.7z nanopi-neo_developer-<datestr>.img`
 
 # RPi3
 
@@ -34,4 +34,4 @@
 15. Transfer the microsd to a linux box
 17. and run `sudo shrink-image.sh /dev/sda /tmp/raspberry-pi_developer-$(date +'%y%m%d').img`  ([shrink-image.sh source](https://github.com/ConnectBox/connectbox-tools/blob/master/deployment/shrink-image.sh))
 18. `shasum raspberry-pi_developer-<datestr>.img > raspberry-pi_developer-<datestr>.img.SHA1`
-19. `7z a raspberry-pi_developer-<datestr>.img.7z raspberry-pi_developer-<datestr>.img`
+19. `7z a -t7z -m0=lzma -mx=9 -mfb=64 -md=32m -ms=on raspberry-pi_developer-<datestr>.img.7z raspberry-pi_developer-<datestr>.img`
