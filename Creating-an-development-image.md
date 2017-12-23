@@ -1,7 +1,10 @@
 # Overall
 
 1. Update the CHANGELOG.md file to show there is a new release.
-1. Tag ConnectBox/pi repo with “vYYYYMMDD” (other repos too?)
+1. Tag and `push —tags` the following repos with tag “vYYYYMMDD”
+   1. Connectbox-pi
+   1. NEO_BatteryLevelShutdown
+   1. connectbox-react-icon-client
 1. Generate NEO and RPi images
 1. Create a Github “release” based on the tag above
 1. Upload the images as artefacts of the release
