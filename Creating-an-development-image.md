@@ -5,6 +5,7 @@
    1. Connectbox-pi
    1. NEO_BatteryLevelShutdown
    1. connectbox-react-icon-client
+   1. connectbox-reports
 1. Generate NEO and RPi images
 1. Create a Github “release” based on the tag above
 1. Upload the images as artefacts of the release
