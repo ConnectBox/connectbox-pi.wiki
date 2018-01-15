@@ -6,12 +6,14 @@
    1. NEO_BatteryLevelShutdown
    1. connectbox-react-icon-client
    1. connectbox-reports
-1. Generate NEO and RPi images
+1. Generate NEO images and (optionally) RPi images
 1. Create a Github “release” based on the tag above
 1. Upload the images as artefacts of the release
 1. Broadcast availability
 
 # Neo
+
+Perform this procedure once for the developer image and once for the release image. Where the procedure mentions `<release-type>`, insert “developer” or “release”.
 
 1. Get the most recent ConnectBox Armbian base image from [the ConnectBox Site](https://connectbox.technology/ConnectBoxImages/?dir=ArmbianBaseImages) and burn to microSD
 2. Boot the NEO with the new microSD
@@ -20,12 +22,15 @@
 5. Ctrl^c and do not create any extra accounts
 6. Put your ssh public key on the device so you don’t need to run ansible with `—-ask-pass`
 7. Add a line in the ansible inventory for the device's IP address
-8. run `ansible-playbook -i inventory site.yml -e developer_mode=True -e deploy_sample_content=False -e do_image_preparation=True --limit=<deviceip>`  . The device will shutdown at the end of the ansible run
+8. Run ansible.
+   1. To create a developer image: `ansible-playbook -i inventory site.yml -e developer_mode=True -e deploy_sample_content=False -e do_image_preparation=True --limit=<deviceip>`
+   1. To create a release image: `ansible-playbook -i inventory site.yml -e deploy_sample_content=False -e do_image_preparation=True --limit=<deviceip>`
+9. Wait for the run to complete. The device will shutdown at the end of the ansible run
 15. Transfer the microsd to a linux box
 16. unmount the microsd drive (probably `sudo umount /dev/sda1`)
-17. and run `sudo shrink-image.sh /dev/sda /tmp/nanopi-neo_developer_$(date +'%y%m%d').img`  ([shrink-image.sh source](https://github.com/ConnectBox/connectbox-tools/blob/master/deployment/shrink-image.sh))
-18. `shasum nanopi-neo_developer-<datestr>.img > nanopi-neo_developer-<datestr>.img.SHA1`
-19. `7z a -t7z -m0=lzma -mx=9 -mfb=64 -md=32m -ms=on nanopi-neo_developer-<datestr>.img.7z nanopi-neo_developer-<datestr>.img`
+17. and run `sudo shrink-image.sh /dev/sda /tmp/nanopi-neo_<release-type>_$(date +'%y%m%d').img`  ([shrink-image.sh source](https://github.com/ConnectBox/connectbox-tools/blob/master/deployment/shrink-image.sh))
+18. `shasum nanopi-neo_<release-type>-<datestr>.img > nanopi-neo_<release-type>-<datestr>.img.SHA1`
+19. `7z a -t7z -m0=lzma -mx=9 -mfb=64 -md=32m -ms=on nanopi-neo_<release-type>-<datestr>.img.7z nanopi-neo_<release-type>-<datestr>.img`
 
 # RPi3
 
