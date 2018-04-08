@@ -15,7 +15,7 @@
 
 Perform this procedure once for the developer image and once for the release image. Where the procedure mentions `<release-type>`, insert “developer” or “release”.
 
-1. Get the most recent ConnectBox Armbian base image from [the ConnectBox Site](https://connectbox.technology/ConnectBoxImages/?dir=ArmbianBaseImages) and burn to microSD
+1. Get the most recent ConnectBox Armbian base image from [ConnectBox Armbian Builds](https://github.com/ConnectBox/armbian-build/releases) and burn to microSD
 2. Boot the NEO with the new microSD
 3. `ssh root@<neoip>` (pwd: 1234)
 4. Set root password to _connectbox_ per the prompts
