@@ -26,11 +26,13 @@ Perform this procedure once for the developer image and once for the release ima
    1. To create a developer image: `ansible-playbook -i inventory site.yml -e developer_mode=True -e deploy_sample_content=False -e do_image_preparation=True --limit=<deviceip>`
    1. To create a release image: `ansible-playbook -i inventory site.yml -e deploy_sample_content=False -e do_image_preparation=True --limit=<deviceip>`
 9. Wait for the run to complete. The device will shutdown at the end of the ansible run
-15. Transfer the microsd to a linux box
-16. unmount the microsd drive (probably `sudo umount /dev/sda1`)
-17. and run `sudo shrink-image.sh /dev/sda /tmp/nanopi-neo_<release-type>_$(date +'%y%m%d').img`  ([shrink-image.sh source](https://github.com/ConnectBox/connectbox-tools/blob/master/deployment/shrink-image.sh))
-18. `shasum nanopi-neo_<release-type>-<datestr>.img > nanopi-neo_<release-type>-<datestr>.img.SHA1`
-19. `7z a -t7z -m0=lzma -mx=9 -mfb=64 -md=32m -ms=on nanopi-neo_<release-type>-<datestr>.img.7z nanopi-neo_<release-type>-<datestr>.img`
+10. Clone https://github.com/ConnectBox/connectbox-tools.git
+11. cd in to connectbox-tools/deployment and run `vagrant up`
+12. `vagrant ssh`
+15. Connect the microsd card to the vagrant VM
+17. Assuming the microsd appears as /dev/sdb, run `sudo /vagrant/shrink-image.sh /dev/sdb ./nanopi-neo_<release-type>_$(date +'%y%m%d').img`
+18. `shasum ./nanopi-neo_<release-type>-<datestr>.img > nanopi-neo_<release-type>-<datestr>.img.SHA1`
+19. `7z a -t7z -m0=lzma -mx=9 -mfb=64 -md=32m -ms=on ./nanopi-neo_<release-type>-<datestr>.img.7z ./nanopi-neo_<release-type>-<datestr>.img`
 
 # RPi3
 
