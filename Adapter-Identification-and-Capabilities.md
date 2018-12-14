@@ -1,5 +1,7 @@
 # USB RTL 8812AU with USB-A connector: brand X
 
+_looks like 1T1R_, which would make it an 8811AU (even though it's using the 8812 driver)
+
 ```
 # cat /sys/class/net/wlan0/device/uevent
 DEVTYPE=usb_interface
