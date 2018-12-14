@@ -275,58 +275,6 @@ Wiphy phy2
                         * 36.0 Mbps
                         * 48.0 Mbps
                         * 54.0 Mbps
-# iw list
-Wiphy phy2
-        max # scan SSIDs: 9
-        max scan IEs length: 2304 bytes
-        max # sched scan SSIDs: 0
-        max # match sets: 0
-        max # scan plans: 1
-        max scan plan interval: -1
-        max scan plan iterations: 0
-        Retry short limit: 7
-        Retry long limit: 4
-        Coverage class: 0 (up to 0m)
-        Supported Ciphers:
-                * WEP40 (00-0f-ac:1)
-                * WEP104 (00-0f-ac:5)
-                * TKIP (00-0f-ac:2)
-                * CCMP-128 (00-0f-ac:4)
-        Available Antennas: TX 0 RX 0
-        Supported interface modes:
-                 * IBSS
-                 * managed
-                 * AP
-                 * monitor
-                 * P2P-client
-                 * P2P-GO
-        Band 1:
-                Capabilities: 0x1972
-                        HT20/HT40
-                        Static SM Power Save
-                        RX Greenfield
-                        RX HT20 SGI
-                        RX HT40 SGI
-                        RX STBC 1-stream
-                        Max AMSDU length: 7935 bytes
-                        DSSS/CCK HT40
-                Maximum RX AMPDU length 65535 bytes (exponent: 0x003)
-                Minimum RX AMPDU time spacing: 16 usec (0x07)
-                HT Max RX data rate: 300 Mbps
-                HT TX/RX MCS rate indexes supported: 0-15
-                Bitrates (non-HT):
-                        * 1.0 Mbps
-                        * 2.0 Mbps
-                        * 5.5 Mbps
-                        * 11.0 Mbps
-                        * 6.0 Mbps
-                        * 9.0 Mbps
-                        * 12.0 Mbps
-                        * 18.0 Mbps
-                        * 24.0 Mbps
-                        * 36.0 Mbps
-                        * 48.0 Mbps
-                        * 54.0 Mbps
                 Frequencies:
                         * 2412 MHz [1] (20.0 dBm)
                         * 2417 MHz [2] (20.0 dBm)
