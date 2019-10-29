@@ -1,4 +1,16 @@
-# Overall
+# Background
+
+This is the process for creating a ConnectBox image, suitable for burning by end-users onto microSD. This process can generate images for a NanoPi NEO, and for a Raspberry Pi (tested on Rpi0w and Rpi3) and only requires limited manual intervention. There are once-off steps, and steps per-build.
+
+
+# Once-off steps
+
+1. Checkout the [connectbox-tools](https://github.com/ConnectBox/connectbox-tools) repo. It contains the tooling required to create an image
+1. The build process uses the github v3 API to tag repositories, so you need to get a [Github API personal access token](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line). The token only needs the _public_repo_ scope (and should only be given that scope, to reduce the scope for damage if it is lost)
+1. The build process tags several repos (see the `CONNECTBOX_REPOS` in https://github.com/ConnectBox/connectbox-tools/blob/master/deployment/prepare_release.py#L18 for the up-to-date list). Your github account must have write access to each of these repos.
+
+
+# Per-build
 
 1. Update the CHANGELOG.md file to show there is a new release.
 1. Tag and `push —-tags` the following repos with tag “vYYYYMMDD”
