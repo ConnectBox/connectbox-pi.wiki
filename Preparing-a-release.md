@@ -22,7 +22,14 @@ This is the process for creating a ConnectBox image, suitable for burning by end
 
 # Per-build
 
+This assumes you're using the automated machine setup above. If you're using the manual method, you can probably replace `/vagrant` with the `deployment` directory of the `connectbox-tools` repo that you've checked out on the machine.
+
 1. Update the CHANGELOG.md file to show there is a new release.
+1. Prepare a clean image on your target device. On a NEO, use the most recent release from the https://github.com/ConnectBox/armbian-build repository. For an RPi, try the most recent release of Raspbian lite, but know that ymmv because their image changes.
+1. Make sure that you can perform a passwordless login as root on the target device (the `setup-armbian-host.sh` in the `deployment` directory makes it easy if you have keys already available)
+1. Run `CONNECTBOX_GITHUB_TOKEN=<whatever-it-is> python3 /vagrant/prepare_release.py` on the release machine and follow the instructions.
+1. If the process fails before you remove the microSD from the target device, you can continue the process by running `CONNECTBOX_GITHUB_TOKEN=<whatever-it-is> python3 /vagrant/prepare_release.py --use-existing-tag --tag=<whatever-tag-you-used-when-it-failed>`
+
 1. Tag and `push —-tags` the following repos with tag “vYYYYMMDD”
    1. Connectbox-pi
    1. NEO_BatteryLevelShutdown
