@@ -6,9 +6,19 @@ This is the process for creating a ConnectBox image, suitable for burning by end
 # Once-off steps
 
 1. Checkout the [connectbox-tools](https://github.com/ConnectBox/connectbox-tools) repo. It contains the tooling required to create an image
-1. The build process uses the github v3 API to tag repositories, so you need to get a [Github API personal access token](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line). The token only needs the _public_repo_ scope (and should only be given that scope, to reduce the scope for damage if it is lost)
-1. The build process tags several repos (see the `CONNECTBOX_REPOS` in https://github.com/ConnectBox/connectbox-tools/blob/master/deployment/prepare_release.py#L18 for the up-to-date list). Your github account must have write access to each of these repos.
+1. The build process uses the github v3 API to tag repositories, so you need to create a [Github API personal access token](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line). The token only needs the _public_repo_ scope (and should only be given that scope, to reduce the scope for damage if it is lost)
+1. The build process tags several repos (see the `CONNECTBOX_REPOS` in https://github.com/ConnectBox/connectbox-tools/blob/master/deployment/prepare_release.py#L18 for the up-to-date list). The Github account that created the API access token must have write access to each of these repos.
 
+## Release Machine Setup (automated)
+
+1. Install VMWare and a current version of Vagrant (the Vagrantfile can be changed to use Virtualbox - if you look in the revision history of the Vagrantfile you will see a time when builds were done on Virtualbox)
+1. cd into the `deployment` directory of the `connectbox-tools` repository and run `vagrant up`
+
+## Release Machine Setup (manual)
+
+1. Find a machine running Ubuntu 16.04 and login to it.
+2. Run the `apt-get` commands listed in the `deployment/Vagrantfile` of the `connectbox-tools` repository.
+3. Checkout the [connectbox-tools](https://github.com/ConnectBox/connectbox-tools) repo, cd into the `deployment` directory of the checkout and run `pip3 install -r requirements.txt`
 
 # Per-build
 
