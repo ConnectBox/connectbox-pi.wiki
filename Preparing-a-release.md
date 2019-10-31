@@ -27,10 +27,10 @@ This assumes you're using the automated machine setup above. If you're using the
 1. Update the CHANGELOG.md file to show there is a new release.
 1. Prepare a clean image on your target device. On a NEO, use the most recent release from the https://github.com/ConnectBox/armbian-build repository. For an RPi, try the most recent release of Raspbian lite, but know that ymmv because their image changes.
 1. Make sure that you can perform a passwordless login as root on the target device (the `setup-armbian-host.sh` in the `deployment` directory makes it easy if you have keys already available, and automates the 4 steps below, assuming you're building a NEO image - it's different for an RPi)
-  1. `ssh root@<neoip>` (pwd: 1234)
-  1. Set root password to _connectbox_ per the prompts
-  1. Ctrl^c and do not create any extra accounts
-  1. Put your ssh public key on the device so you don’t need to run ansible with `—-ask-pass`
+    1. `ssh root@<neoip>` (pwd: 1234)
+    1. Set root password to _connectbox_ per the prompts
+    1. Ctrl^c and do not create any extra accounts
+    1. Put your ssh public key on the device so you don’t need to run ansible with `—-ask-pass`
 1. Run `CONNECTBOX_GITHUB_TOKEN=<whatever-it-is> python3 /vagrant/prepare_release.py` on the release machine and follow the instructions.
 1. If the process fails before you remove the microSD from the target device, you can continue the process by running `CONNECTBOX_GITHUB_TOKEN=<whatever-it-is> python3 /vagrant/prepare_release.py --use-existing-tag --tag=<whatever-tag-you-used-when-it-failed>`
 1. Update the description of the github release to add release notes, consider whether this is a pre-release and mark it accordingly (historically, release have been marked as pre-release when they've only had limited testing).
