@@ -24,8 +24,9 @@ This is the process for creating a ConnectBox image, suitable for burning by end
 
 This assumes you're using the automated machine setup above. If you're using the manual method, you can probably replace `/vagrant` with the `deployment` directory of the `connectbox-tools` repo that you've checked out on the machine.
 
-1. Update the CHANGELOG.md file to show there is a new release.
+1. Update the CHANGELOG.md file in the connectbox-pi repository to list any changes since the last build
 1. Prepare a clean image on your target device. On a NEO, use the most recent release from the https://github.com/ConnectBox/armbian-build repository. For an RPi, try the most recent release of Raspbian lite, but know that ymmv because their image changes.
+1. Login to the virtual machine that you've setup in the _Release Machine Setup_ section. You can do that by running `vagrant ssh` in the `connectbox-tools/deployment` directory to login to the virtual machine.
 1. Make sure that you can perform a passwordless login as root on the target device (the `setup-armbian-host.sh` in the `deployment` directory makes it easy if you have keys already available, and automates the 4 steps below, assuming you're building a NEO image - it's different for an RPi)
     1. `ssh root@<neoip>` (pwd: 1234)
     1. Set root password to _connectbox_ per the prompts
