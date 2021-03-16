@@ -2,22 +2,23 @@ We often need to have conditional logic inside the ansible playbooks depending o
 
 # Hardware Platforms
 
-| Ansible Variable            | Raspberry Pi 3 | Raspberry Pi Zero W | Orange Pi Zero | VirtualBox | AWS        | Pine64  |
-| --------------------------- | -------------- | ------------------- | -------------- | ---------- | ---------- | ------- |
-| ansible_architecture        | armv7l         | armv6l              | armv7l         | x86_64     | x86_64     | aarch64 |
-| ansible_bios_version        | NA             | NA                  | NA             | VirtualBox | 4.2.amazon | NA      |
-| ansible_processor_cores     | 1              | 1                   | 1              | (depends)  | (depends)  | 1       |
-| ansible_processor_count     | 4              | 1                   | 4              | (depends)  | (depends)  | 1       |
-| ansible_virtualization_type | NA             | NA                  | NA             | VirtualBox | xen        | NA      |
+| Ansible Variable            |Raspberry PI 4b+| Raspberry Pi3b+| Raspberry Pi Zero W | NanoPi NEO     | VirtualBox | AWS        | NanoPI NEO3 |
+| --------------------------- |----------------| -------------- | ------------------- | -------------- | ---------- | ---------- | ------------|
+| ansible_architecture        | armv8 A72      | armv8 A53      | armv6l              | armv7l         | x86_64     | x86_64     | RockChip A53|
+| ansible_bios_version        | NA             | NA             | NA                  | NA             | VirtualBox | 4.2.amazon | NA          |
+| ansible_processor_cores     | 1              | 1              | 1                   | 1              | (depends)  | (depends)  | 1           |
+| ansible_processor_count     | 4              | 4              | 1                   | 4              | (depends)  | (depends)  | 4           |
+| ansible_virtualization_type | NA             | NA             | NA                  | NA             | VirtualBox | xen        | NA          |
 
 # Processor Specifics
 
 ansible_processor has an inconsistent length but ansible_processor[0] is:
 
-* Raspberry Pi 3: ARMv7 Processor rev 4 (v7l)
+* Raspberry Pi 4b+: ARMv8 Processor rev ? (v72)
+* Raspberry Pi 3b+: ARMv7 Processor rev 4 (v7l)
 * Raspberry Pi Zero W: ARMv6-compatible processor rev 7 (v6l)
-* Orange Pi Zero: ARMv7 Processor rev 5 (v7l)
-* Pine64: AArch64 Processor rev 4 (aarch64)
+* NanoPi Neo : ARMv7 Processor rev 5 (v7l)
+* NanoPi Neo3: ARMv8 A53 Processor rev ? (?)
 
 (Information is too wide to put into the table above)
 
